@@ -4,7 +4,7 @@ Data and code for:
 
 > Mallik A†, Garai S†\*, Paul RK, Misra T\*. *Otolith outlines as signals: wavelet–CEEMDAN energy fingerprints and mirror-image pairing for interpretable, leakage-aware fish species identification.* (manuscript in preparation; † equal contribution, \* corresponding authors)
 >
-> Contact: Tanuj Misra, <tanujmisra102@gmail.com>; Sandip Garai, <sandipnicksandy@gmail.com>
+> Contact: Sandip Garai, <sandipnicksandy@gmail.com>; Tanuj Misra, <tanujmisra102@gmail.com>
 
 This repository holds the photographs, every analysis script and every derived data file. One command (`./run_all.sh`) reproduces every number of the article in `results/summary.json`. The figures and tables of the article are published with the article; each one is drawn from the derived data files in `data/derived`.
 
