@@ -117,4 +117,4 @@ export OTOLITH_WEIGHTS_DIR=/path/to/weights HF_HUB_OFFLINE=1
 
 ## Licence and citation
 
-Code: MIT (`LICENSE`). Photographs and derived data: CC BY 4.0 (`data/LICENSE.md`). Please cite the dataset (`CITATION.cff`; DOI from Zenodo) and the article.
+Code: MIT (`LICENSE`). Photographs and derived data: CC BY 4.0 (`data/LICENSE.md`). Please cite the dataset (`CITATION.cff`; https://doi.org/10.5281/zenodo.25861004) and the article.

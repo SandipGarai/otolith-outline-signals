@@ -4,6 +4,8 @@ title: "Data and code for: Otolith outlines as signals – wavelet–CEEMDAN ene
 type: dataset
 version: 1.0.0
 date-released: 2027-01-01
+doi: 10.5281/zenodo.25861004
+repository-code: "https://github.com/SandipGarai/otolith-outline-signals"
 license: [MIT, CC-BY-4.0]
 authors:
   - family-names: Mallik
