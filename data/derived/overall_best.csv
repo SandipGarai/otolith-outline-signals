@@ -1,0 +1,2 @@
+feature_set,model,family
+DINOv2 ViT-B/14 (RGB),LDA,Deep (frozen)

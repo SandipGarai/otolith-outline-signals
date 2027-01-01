@@ -1,0 +1,1086 @@
+{
+ "species": {
+  "AC": {
+   "name": "Anodontostoma chacunda",
+   "family": "Clupeidae"
+  },
+  "CD": {
+   "name": "Coilia dussumieri",
+   "family": "Engraulidae"
+  },
+  "ED": {
+   "name": "Epinephelus diacanthus",
+   "family": "Epinephelidae"
+  },
+  "JG": {
+   "name": "Johnius glaucus",
+   "family": "Sciaenidae"
+  },
+  "MC": {
+   "name": "Mugil cephalus",
+   "family": "Mugilidae"
+  }
+ },
+ "data": {
+  "n_images": 91,
+  "n_unique": 66,
+  "n_duplicates": 25,
+  "n_excluded": 2,
+  "n_otoliths": 64,
+  "per_species": {
+   "AC": {
+    "supplied": 20,
+    "unique": 13,
+    "analysed": 12
+   },
+   "CD": {
+    "supplied": 16,
+    "unique": 8,
+    "analysed": 8
+   },
+   "ED": {
+    "supplied": 13,
+    "unique": 12,
+    "analysed": 11
+   },
+   "JG": {
+    "supplied": 16,
+    "unique": 8,
+    "analysed": 8
+   },
+   "MC": {
+    "supplied": 26,
+    "unique": 25,
+    "analysed": 25
+   }
+  },
+  "image_sizes": [
+   "704 × 528",
+   "622 × 466"
+  ],
+  "dup_max_mad": 0.0,
+  "distinct_min_mad": 3.376,
+  "excluded": [
+   "403_5",
+   "603_42"
+  ],
+  "exclusion_reason": "otolith not properly cleaned before photography"
+ },
+ "design": {
+  "cv_folds": 4,
+  "cv_repeats": 25,
+  "inner_folds": 3,
+  "n_outer_splits": 100,
+  "n_permutations": 200,
+  "n_harmonics": 20,
+  "n_cdfd": 20
+ },
+ "features": {
+  "cdfd": 20,
+  "efa": 19,
+  "shape_indices": 16,
+  "ceemdan": 12,
+  "modwt": 11,
+  "texture": 6
+ },
+ "stats": {
+  "kw_sig": 57,
+  "kw_n": 61,
+  "kw_top": "cdfd_02",
+  "kw_top_eps": 0.903,
+  "kw_dec_sig": 21,
+  "kw_dec_n": 23,
+  "kw_dec_top": "modwt_D6",
+  "kw_dec_top_eps": 0.817,
+  "permanova_F": 13.193,
+  "permanova_R2": 0.472,
+  "permanova_p": 0.0,
+  "permanova_perm": 9999,
+  "disp_F": 17.472,
+  "disp_p": 0.0,
+  "pair_min": "ED–MC",
+  "pair_min_R2": 0.104,
+  "pair_max": "AC–CD",
+  "pair_max_R2": 0.596,
+  "pair_max_p": 0.002,
+  "pc1": 0.28,
+  "pc2": 0.19,
+  "ld1": 0.53,
+  "ld2": 0.224
+ },
+ "reference": {
+  "model": "LDA",
+  "feature_set": "All shape",
+  "bacc": 0.984,
+  "bacc_sd": 0.014,
+  "acc": 0.986,
+  "f1": 0.988,
+  "kappa": 0.982
+ },
+ "chance": {
+  "bacc": 0.204,
+  "bacc_sd": 0.057
+ },
+ "permutation": {
+  "observed": 0.982,
+  "null_mean": 0.193,
+  "null_sd": 0.057,
+  "null_max": 0.399,
+  "p": 0.005
+ },
+ "per_species": {
+  "AC": {
+   "sensitivity": 1.0,
+   "precision": 1.0
+  },
+  "CD": {
+   "sensitivity": 1.0,
+   "precision": 1.0
+  },
+  "ED": {
+   "sensitivity": 0.924,
+   "precision": 0.996
+  },
+  "JG": {
+   "sensitivity": 1.0,
+   "precision": 1.0
+  },
+  "MC": {
+   "sensitivity": 0.998,
+   "precision": 0.967
+  }
+ },
+ "importance": {
+  "sets": {
+   "shape_indices": 0.527,
+   "cdfd": 0.171,
+   "efa": 0.1
+  },
+  "top": [
+   {
+    "feature": "hu2",
+    "value": 0.059
+   },
+   {
+    "feature": "cdfd_02",
+    "value": 0.037
+   },
+   {
+    "feature": "convexity",
+    "value": 0.028
+   },
+   {
+    "feature": "ellipse_axis_ratio",
+    "value": 0.024
+   },
+   {
+    "feature": "efa_h03",
+    "value": 0.022
+   },
+   {
+    "feature": "hu1",
+    "value": 0.02
+   }
+  ]
+ },
+ "leakage": {
+  "bacc_with_duplicates": 0.989,
+  "sd": 0.009,
+  "inflation": 0.005
+ },
+ "misclassified": {
+  "n_ever": 4,
+  "always": []
+ },
+ "confusion_reference": {
+  "AC": {
+   "AC": 1.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "CD": {
+   "AC": 0.0,
+   "CD": 1.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "ED": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.924,
+   "JG": 0.0,
+   "MC": 0.076
+  },
+  "JG": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 1.0,
+   "MC": 0.0
+  },
+  "MC": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.002,
+   "JG": 0.0,
+   "MC": 0.998
+  }
+ },
+ "feature_sets": [
+  {
+   "feature_set": "All shape + MODWT + CEEMDAN",
+   "family": "Decomposition",
+   "model": "LDA",
+   "bacc": 0.998,
+   "bacc_sd": 0.006,
+   "f1": 0.998,
+   "kappa": 0.997
+  },
+  {
+   "feature_set": "MODWT + CEEMDAN",
+   "family": "Decomposition",
+   "model": "Random forest",
+   "bacc": 0.997,
+   "bacc_sd": 0.007,
+   "f1": 0.998,
+   "kappa": 0.997
+  },
+  {
+   "feature_set": "MODWT",
+   "family": "Decomposition",
+   "model": "Random forest",
+   "bacc": 0.993,
+   "bacc_sd": 0.012,
+   "f1": 0.995,
+   "kappa": 0.992
+  },
+  {
+   "feature_set": "CEEMDAN",
+   "family": "Decomposition",
+   "model": "LDA",
+   "bacc": 0.781,
+   "bacc_sd": 0.032,
+   "f1": 0.766,
+   "kappa": 0.765
+  },
+  {
+   "feature_set": "ConvNeXt-T fine-tuned (RGB)",
+   "family": "Deep (fine-tuned)",
+   "model": "End-to-end",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T fine-tuned (silhouette)",
+   "family": "Deep (fine-tuned)",
+   "model": "End-to-end",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T (RGB)",
+   "family": "Deep (frozen)",
+   "model": "LDA",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-B/14 (RGB)",
+   "family": "Deep (frozen)",
+   "model": "LDA",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-S/14 (RGB)",
+   "family": "Deep (frozen)",
+   "model": "SVM (RBF)",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "ResNet-50 (RGB)",
+   "family": "Deep (frozen)",
+   "model": "LDA",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T (silhouette)",
+   "family": "Deep (frozen)",
+   "model": "LDA",
+   "bacc": 0.994,
+   "bacc_sd": 0.01,
+   "f1": 0.996,
+   "kappa": 0.993
+  },
+  {
+   "feature_set": "DINOv2 ViT-S/14 (silhouette)",
+   "family": "Deep (frozen)",
+   "model": "Random forest",
+   "bacc": 0.99,
+   "bacc_sd": 0.014,
+   "f1": 0.991,
+   "kappa": 0.987
+  },
+  {
+   "feature_set": "DINOv2 ViT-B/14 (silhouette)",
+   "family": "Deep (frozen)",
+   "model": "LDA",
+   "bacc": 0.981,
+   "bacc_sd": 0.004,
+   "f1": 0.986,
+   "kappa": 0.978
+  },
+  {
+   "feature_set": "ResNet-50 (silhouette)",
+   "family": "Deep (frozen)",
+   "model": "Random forest",
+   "bacc": 0.98,
+   "bacc_sd": 0.004,
+   "f1": 0.983,
+   "kappa": 0.973
+  },
+  {
+   "feature_set": "Shape + decomposition + DINOv2-B silhouette",
+   "family": "Fusion",
+   "model": "LDA",
+   "bacc": 0.985,
+   "bacc_sd": 0.007,
+   "f1": 0.989,
+   "kappa": 0.982
+  },
+  {
+   "feature_set": "All shape + texture",
+   "family": "Hand-crafted",
+   "model": "LDA",
+   "bacc": 0.995,
+   "bacc_sd": 0.011,
+   "f1": 0.996,
+   "kappa": 0.993
+  },
+  {
+   "feature_set": "All shape",
+   "family": "Hand-crafted",
+   "model": "LDA",
+   "bacc": 0.984,
+   "bacc_sd": 0.014,
+   "f1": 0.988,
+   "kappa": 0.982
+  },
+  {
+   "feature_set": "CDFD",
+   "family": "Hand-crafted",
+   "model": "LDA",
+   "bacc": 0.956,
+   "bacc_sd": 0.016,
+   "f1": 0.962,
+   "kappa": 0.955
+  },
+  {
+   "feature_set": "Shape indices",
+   "family": "Hand-crafted",
+   "model": "LDA",
+   "bacc": 0.946,
+   "bacc_sd": 0.023,
+   "f1": 0.947,
+   "kappa": 0.938
+  },
+  {
+   "feature_set": "EFA",
+   "family": "Hand-crafted",
+   "model": "Random forest",
+   "bacc": 0.902,
+   "bacc_sd": 0.023,
+   "f1": 0.898,
+   "kappa": 0.88
+  }
+ ],
+ "best_per_family": {
+  "Decomposition": {
+   "feature_set": "All shape + MODWT + CEEMDAN",
+   "model": "LDA",
+   "bacc": 0.998,
+   "bacc_sd": 0.006,
+   "kappa": 0.997
+  },
+  "Deep (fine-tuned)": {
+   "feature_set": "ConvNeXt-T fine-tuned (RGB)",
+   "model": "End-to-end",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "kappa": 1.0
+  },
+  "Deep (frozen)": {
+   "feature_set": "ConvNeXt-T (RGB)",
+   "model": "LDA",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "kappa": 1.0
+  },
+  "Fusion": {
+   "feature_set": "Shape + decomposition + DINOv2-B silhouette",
+   "model": "LDA",
+   "bacc": 0.985,
+   "bacc_sd": 0.007,
+   "kappa": 0.982
+  },
+  "Hand-crafted": {
+   "feature_set": "All shape + texture",
+   "model": "LDA",
+   "bacc": 0.995,
+   "bacc_sd": 0.011,
+   "kappa": 0.993
+  }
+ },
+ "overall_best": {
+  "feature_set": "DINOv2 ViT-B/14 (RGB)",
+  "model": "LDA",
+  "family": "Deep (frozen)",
+  "bacc": 1.0,
+  "bacc_sd": 0.0
+ },
+ "family_tests": [
+  {
+   "feature_set": "ConvNeXt-T fine-tuned (RGB)",
+   "model": "End-to-end",
+   "family": "Deep (fine-tuned)",
+   "diff": 0.017,
+   "t": 0.646,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T fine-tuned (silhouette)",
+   "model": "End-to-end",
+   "family": "Deep (fine-tuned)",
+   "diff": 0.017,
+   "t": 0.646,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T (RGB)",
+   "model": "LDA",
+   "family": "Deep (frozen)",
+   "diff": 0.015,
+   "t": 0.728,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "ResNet-50 (RGB)",
+   "model": "LDA",
+   "family": "Deep (frozen)",
+   "diff": 0.015,
+   "t": 0.728,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-S/14 (RGB)",
+   "model": "SVM (RBF)",
+   "family": "Deep (frozen)",
+   "diff": 0.015,
+   "t": 0.728,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-B/14 (RGB)",
+   "model": "LDA",
+   "family": "Deep (frozen)",
+   "diff": 0.015,
+   "t": 0.728,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "All shape + MODWT + CEEMDAN",
+   "model": "LDA",
+   "family": "Decomposition",
+   "diff": 0.014,
+   "t": 0.708,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "MODWT + CEEMDAN",
+   "model": "Random forest",
+   "family": "Decomposition",
+   "diff": 0.013,
+   "t": 0.714,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "All shape + texture",
+   "model": "LDA",
+   "family": "Hand-crafted",
+   "diff": 0.011,
+   "t": 0.636,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "ConvNeXt-T (silhouette)",
+   "model": "LDA",
+   "family": "Deep (frozen)",
+   "diff": 0.009,
+   "t": 0.506,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "MODWT",
+   "model": "Random forest",
+   "family": "Decomposition",
+   "diff": 0.009,
+   "t": 0.543,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-S/14 (silhouette)",
+   "model": "Random forest",
+   "family": "Deep (frozen)",
+   "diff": 0.006,
+   "t": 0.3,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "Shape + decomposition + DINOv2-B silhouette",
+   "model": "LDA",
+   "family": "Fusion",
+   "diff": 0.001,
+   "t": 0.039,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "DINOv2 ViT-B/14 (silhouette)",
+   "model": "LDA",
+   "family": "Deep (frozen)",
+   "diff": -0.003,
+   "t": -0.092,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "ResNet-50 (silhouette)",
+   "model": "Random forest",
+   "family": "Deep (frozen)",
+   "diff": -0.006,
+   "t": -0.381,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "CDFD",
+   "model": "LDA",
+   "family": "Hand-crafted",
+   "diff": -0.028,
+   "t": -1.017,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "Shape indices",
+   "model": "LDA",
+   "family": "Hand-crafted",
+   "diff": -0.035,
+   "t": -1.124,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "EFA",
+   "model": "Random forest",
+   "family": "Hand-crafted",
+   "diff": -0.081,
+   "t": -1.912,
+   "p_holm": 1.0
+  },
+  {
+   "feature_set": "CEEMDAN",
+   "model": "LDA",
+   "family": "Decomposition",
+   "diff": -0.205,
+   "t": -4.102,
+   "p_holm": 0.002
+  }
+ ],
+ "n_better_sig": 0,
+ "n_worse_sig": 1,
+ "rgb_vs_silhouette": [
+  {
+   "backbone": "ConvNeXt-T",
+   "rgb": 1.0,
+   "silhouette": 0.994,
+   "diff": 0.006
+  },
+  {
+   "backbone": "DINOv2 ViT-B/14",
+   "rgb": 1.0,
+   "silhouette": 0.981,
+   "diff": 0.019
+  },
+  {
+   "backbone": "DINOv2 ViT-S/14",
+   "rgb": 1.0,
+   "silhouette": 0.99,
+   "diff": 0.01
+  },
+  {
+   "backbone": "ResNet-50",
+   "rgb": 1.0,
+   "silhouette": 0.98,
+   "diff": 0.02
+  }
+ ],
+ "rgb_minus_sil_mean": 0.014,
+ "pretrained": [
+  {
+   "model": "ResNet-50",
+   "timm_name": "resnet50.a1_in1k",
+   "hf_hub_id": "timm/resnet50.a1_in1k",
+   "architecture": "ResNet",
+   "parameters_million": 23.5,
+   "embedding_dim": 2048,
+   "pretraining": "ImageNet-1k (1.28 M labelled images), supervised; timm A1 training recipe",
+   "native_input": "(3, 224, 224)",
+   "input_used": "3x224x224",
+   "normalisation_mean": "(0.485, 0.456, 0.406)",
+   "normalisation_std": "(0.229, 0.224, 0.225)",
+   "license": "apache-2.0",
+   "seconds": 3.7
+  },
+  {
+   "model": "ConvNeXt-T",
+   "timm_name": "convnext_tiny.fb_in22k_ft_in1k",
+   "hf_hub_id": "timm/convnext_tiny.fb_in22k_ft_in1k",
+   "architecture": "ConvNeXt",
+   "parameters_million": 27.8,
+   "embedding_dim": 768,
+   "pretraining": "ImageNet-22k (≈14 M labelled images), supervised, fine-tuned on ImageNet-1k",
+   "native_input": "(3, 224, 224)",
+   "input_used": "3x224x224",
+   "normalisation_mean": "(0.485, 0.456, 0.406)",
+   "normalisation_std": "(0.229, 0.224, 0.225)",
+   "license": "apache-2.0",
+   "seconds": 5.2
+  },
+  {
+   "model": "DINOv2 ViT-S/14",
+   "timm_name": "vit_small_patch14_dinov2.lvd142m",
+   "hf_hub_id": "timm/vit_small_patch14_dinov2.lvd142m",
+   "architecture": "VisionTransformer",
+   "parameters_million": 21.6,
+   "embedding_dim": 384,
+   "pretraining": "LVD-142M (142 M curated unlabelled images), self-supervised DINOv2",
+   "native_input": "(3, 518, 518)",
+   "input_used": "3x224x224",
+   "normalisation_mean": "(0.485, 0.456, 0.406)",
+   "normalisation_std": "(0.229, 0.224, 0.225)",
+   "license": "apache-2.0",
+   "seconds": 1.4
+  },
+  {
+   "model": "DINOv2 ViT-B/14",
+   "timm_name": "vit_base_patch14_dinov2.lvd142m",
+   "hf_hub_id": "timm/vit_base_patch14_dinov2.lvd142m",
+   "architecture": "VisionTransformer",
+   "parameters_million": 85.7,
+   "embedding_dim": 768,
+   "pretraining": "LVD-142M (142 M curated unlabelled images), self-supervised DINOv2",
+   "native_input": "(3, 518, 518)",
+   "input_used": "3x224x224",
+   "normalisation_mean": "(0.485, 0.456, 0.406)",
+   "normalisation_std": "(0.229, 0.224, 0.225)",
+   "license": "apache-2.0",
+   "seconds": 2.5
+  }
+ ],
+ "deep_env": {
+  "torch": "2.11.0+cu128",
+  "timm": "1.0.32",
+  "cuda": 12.8,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "finetune_settings": {
+  "architecture": "convnext_tiny.fb_in22k_ft_in1k",
+  "epochs": 40,
+  "batch": 16,
+  "lr_backbone": 0.0001,
+  "lr_head": 0.001,
+  "weight_decay": 0.05,
+  "warmup_epochs": 3,
+  "label_smoothing": 0.1,
+  "repeats": 5,
+  "folds": 4,
+  "seconds": 349
+ },
+ "confusion_overall_best": {
+  "AC": {
+   "AC": 1.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "CD": {
+   "AC": 0.0,
+   "CD": 1.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "ED": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 1.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "JG": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 1.0,
+   "MC": 0.0
+  },
+  "MC": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 1.0
+  }
+ },
+ "confusion_decomposition": {
+  "AC": {
+   "AC": 1.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "CD": {
+   "AC": 0.0,
+   "CD": 1.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 0.0
+  },
+  "ED": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.989,
+   "JG": 0.0,
+   "MC": 0.011
+  },
+  "JG": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 1.0,
+   "MC": 0.0
+  },
+  "MC": {
+   "AC": 0.0,
+   "CD": 0.0,
+   "ED": 0.0,
+   "JG": 0.0,
+   "MC": 1.0
+  }
+ },
+ "decomposition_best": {
+  "model": "LDA",
+  "feature_set": "All shape + MODWT + CEEMDAN",
+  "bacc": 0.998,
+  "bacc_sd": 0.006,
+  "acc": 0.998,
+  "f1": 0.998,
+  "kappa": 0.997
+ },
+ "modwt_only": {
+  "model": "LDA",
+  "feature_set": "MODWT",
+  "bacc": 0.986,
+  "bacc_sd": 0.008,
+  "acc": 0.988,
+  "f1": 0.99,
+  "kappa": 0.984
+ },
+ "ceemdan_only": {
+  "model": "LDA",
+  "feature_set": "CEEMDAN",
+  "bacc": 0.781,
+  "bacc_sd": 0.032,
+  "acc": 0.823,
+  "f1": 0.766,
+  "kappa": 0.765
+ },
+ "deep_best_silhouette": {
+  "feature_set": "ConvNeXt-T fine-tuned (silhouette)",
+  "family": "Deep (fine-tuned)",
+  "model": "End-to-end",
+  "bacc": 1.0,
+  "bacc_sd": 0.0,
+  "f1": 1.0,
+  "kappa": 1.0
+ },
+ "modwt_ceemdan": {
+  "model": "LDA",
+  "feature_set": "MODWT + CEEMDAN",
+  "bacc": 0.993,
+  "bacc_sd": 0.01,
+  "acc": 0.994,
+  "f1": 0.995,
+  "kappa": 0.992
+ },
+ "modwt_ceemdan_best": {
+  "model": "Random forest",
+  "feature_set": "MODWT + CEEMDAN",
+  "bacc": 0.997,
+  "bacc_sd": 0.007,
+  "acc": 0.998,
+  "f1": 0.998,
+  "kappa": 0.997
+ },
+ "deep_best_sil_frozen": {
+  "feature_set": "ConvNeXt-T (silhouette)",
+  "family": "Deep (frozen)",
+  "model": "LDA",
+  "bacc": 0.994,
+  "bacc_sd": 0.01,
+  "f1": 0.996,
+  "kappa": 0.993
+ },
+ "deep_best_rgb_frozen": {
+  "feature_set": "ConvNeXt-T (RGB)",
+  "family": "Deep (frozen)",
+  "model": "LDA",
+  "bacc": 1.0,
+  "bacc_sd": 0.0,
+  "f1": 1.0,
+  "kappa": 1.0
+ },
+ "finetune": {
+  "rgb": {
+   "feature_set": "ConvNeXt-T fine-tuned (RGB)",
+   "family": "Deep (fine-tuned)",
+   "model": "End-to-end",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  },
+  "silhouette": {
+   "feature_set": "ConvNeXt-T fine-tuned (silhouette)",
+   "family": "Deep (fine-tuned)",
+   "model": "End-to-end",
+   "bacc": 1.0,
+   "bacc_sd": 0.0,
+   "f1": 1.0,
+   "kappa": 1.0
+  }
+ },
+ "growth": {
+  "median_agreement": 0.347,
+  "share_ge_half": 0.031,
+  "median_iqr": 1.625,
+  "neighbour_corr": 0.664,
+  "corr_90": 0.509,
+  "rho": {
+   "AC": 0.505,
+   "CD": -0.62,
+   "ED": 0.5,
+   "JG": null,
+   "MC": -0.582
+  },
+  "p": {
+   "AC": 0.094,
+   "CD": 0.101,
+   "ED": 0.117,
+   "JG": null,
+   "MC": 0.002
+  },
+  "n": {
+   "AC": 12,
+   "CD": 8,
+   "ED": 11,
+   "JG": 8,
+   "MC": 25
+  }
+ },
+ "n_feature_sets": 18,
+ "n_configs": 90,
+ "max_abs_diff": 0.035,
+ "min_p_holm": 0.002,
+ "sens_wavelet": {
+  "n_settings": 21,
+  "n_wavelets": 7,
+  "levels": [
+   6,
+   7,
+   8
+  ],
+  "modwt_min": 0.951,
+  "modwt_max": 0.986,
+  "modwt_smooth_min": 0.983,
+  "modwt_haar_max": 0.967,
+  "comb_min": 0.967,
+  "comb_max": 0.995,
+  "comb_median": 0.991
+ },
+ "sens_ceemdan": {
+  "noise": [
+   0.002,
+   0.005,
+   0.02,
+   0.05
+  ],
+  "ceemdan_min": 0.667,
+  "ceemdan_max": 0.781,
+  "comb_min": 0.992,
+  "comb_max": 0.994
+ },
+ "side": {
+  "n_pairs_compared": 477,
+  "mirror_better": 0.524,
+  "mirror_better_min": 0.5,
+  "mirror_better_max": 0.582,
+  "median_gain": 2.255,
+  "sides": {
+   "AC": [
+    6,
+    6
+   ],
+   "CD": [
+    4,
+    4
+   ],
+   "ED": [
+    6,
+    5
+   ],
+   "JG": [
+    4,
+    4
+   ],
+   "MC": [
+    15,
+    10
+   ]
+  },
+  "n_fish": 35,
+  "n_fish_pairs": 29,
+  "n_single": 6,
+  "n_adjacent": 20,
+  "expected_adjacent": 6.279,
+  "p_adjacent": 0.0,
+  "fish_per_species": {
+   "AC": 6,
+   "CD": 4,
+   "ED": 6,
+   "JG": 4,
+   "MC": 15
+  }
+ },
+ "fish_level": {
+  "reference": 0.993,
+  "decomposition": 1.0,
+  "deep_rgb": 1.0,
+  "deep_sil": 1.0,
+  "modwt_ceemdan": 0.997,
+  "modwt": 1.0,
+  "finetune_rgb": 1.0,
+  "finetune_sil": 1.0
+ },
+ "buffer": {
+  "shape": {
+   "main": 0.984,
+   "buffer": 0.978,
+   "control": 0.973
+  },
+  "modwt": {
+   "main": 0.986,
+   "buffer": 0.984,
+   "control": 0.982
+  },
+  "dec": {
+   "main": 0.993,
+   "buffer": 0.988,
+   "control": 0.984
+  },
+  "all": {
+   "main": 0.998,
+   "buffer": 0.996,
+   "control": 0.986
+  },
+  "size": 3.5
+ },
+ "established": {
+  "aforo_photo": {
+   "main": 0.8,
+   "best": 0.8,
+   "best_classifier": "coarse-to-fine search",
+   "diff": 0.187,
+   "p_holm": 0.0
+  },
+  "aforo_aligned": {
+   "main": 0.989,
+   "best": 0.989,
+   "best_classifier": "coarse-to-fine search",
+   "diff": 0.004,
+   "p_holm": 1.0
+  },
+  "aforo_free": {
+   "main": 0.989,
+   "best": 0.989,
+   "best_classifier": "coarse-to-fine search",
+   "diff": 0.004,
+   "p_holm": 1.0
+  },
+  "atrous_photo": {
+   "main": 0.688,
+   "best": 0.881,
+   "best_classifier": "SVM (RBF)",
+   "diff": 0.302,
+   "p_holm": 0.0
+  },
+  "atrous_aligned": {
+   "main": 0.977,
+   "best": 0.977,
+   "best_classifier": "LDA",
+   "diff": 0.016,
+   "p_holm": 1.0
+  },
+  "shaper_photo": {
+   "main": 0.475,
+   "best": 0.62,
+   "best_classifier": "Random forest",
+   "diff": 0.51,
+   "p_holm": 0.0
+  },
+  "shaper_aligned": {
+   "main": 0.991,
+   "best": 0.991,
+   "best_classifier": "LDA",
+   "diff": 0.003,
+   "p_holm": 1.0
+  },
+  "range": {
+   "photo_main_min": 0.475,
+   "photo_main_max": 0.8,
+   "photo_best_min": 0.62,
+   "photo_best_max": 0.881,
+   "aligned_main_min": 0.977,
+   "aligned_main_max": 0.991,
+   "photo_drop_min": 0.189,
+   "photo_drop_max": 0.516,
+   "aligned_min_p": 1.0,
+   "photo_max_p": 0.0
+  }
+ }
+}

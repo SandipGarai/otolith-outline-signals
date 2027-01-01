@@ -1,0 +1,9 @@
+model,input,key
+ResNet-50,RGB,ResNet-50|RGB
+ResNet-50,silhouette,ResNet-50|silhouette
+ConvNeXt-T,RGB,ConvNeXt-T|RGB
+ConvNeXt-T,silhouette,ConvNeXt-T|silhouette
+DINOv2 ViT-S/14,RGB,DINOv2 ViT-S_14|RGB
+DINOv2 ViT-S/14,silhouette,DINOv2 ViT-S_14|silhouette
+DINOv2 ViT-B/14,RGB,DINOv2 ViT-B_14|RGB
+DINOv2 ViT-B/14,silhouette,DINOv2 ViT-B_14|silhouette

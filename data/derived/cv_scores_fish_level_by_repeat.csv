@@ -1,0 +1,2251 @@
+model,feature_set,repeat,n_fish,balanced_accuracy
+Chance (dummy),All shape,0,35,0.33999999999999997
+Chance (dummy),All shape,1,35,0.24
+Chance (dummy),All shape,2,35,0.19666666666666666
+Chance (dummy),All shape,3,35,0.25666666666666665
+Chance (dummy),All shape,4,35,0.29999999999999993
+Chance (dummy),All shape,5,35,0.26999999999999996
+Chance (dummy),All shape,6,35,0.27666666666666667
+Chance (dummy),All shape,7,35,0.24333333333333332
+Chance (dummy),All shape,8,35,0.24
+Chance (dummy),All shape,9,35,0.22666666666666666
+Chance (dummy),All shape,10,35,0.13666666666666666
+Chance (dummy),All shape,11,35,0.2033333333333333
+Chance (dummy),All shape,12,35,0.3733333333333333
+Chance (dummy),All shape,13,35,0.18333333333333332
+Chance (dummy),All shape,14,35,0.24666666666666665
+Chance (dummy),All shape,15,35,0.13999999999999999
+Chance (dummy),All shape,16,35,0.30666666666666664
+Chance (dummy),All shape,17,35,0.2033333333333333
+Chance (dummy),All shape,18,35,0.1633333333333333
+Chance (dummy),All shape,19,35,0.19666666666666666
+Chance (dummy),All shape,20,35,0.18666666666666668
+Chance (dummy),All shape,21,35,0.026666666666666665
+Chance (dummy),All shape,22,35,0.17666666666666664
+Chance (dummy),All shape,23,35,0.21000000000000002
+Chance (dummy),All shape,24,35,0.24666666666666665
+Chance (dummy),All shape + MODWT + CEEMDAN,0,35,0.33999999999999997
+Chance (dummy),All shape + MODWT + CEEMDAN,1,35,0.24
+Chance (dummy),All shape + MODWT + CEEMDAN,2,35,0.19666666666666666
+Chance (dummy),All shape + MODWT + CEEMDAN,3,35,0.25666666666666665
+Chance (dummy),All shape + MODWT + CEEMDAN,4,35,0.29999999999999993
+Chance (dummy),All shape + MODWT + CEEMDAN,5,35,0.26999999999999996
+Chance (dummy),All shape + MODWT + CEEMDAN,6,35,0.27666666666666667
+Chance (dummy),All shape + MODWT + CEEMDAN,7,35,0.24333333333333332
+Chance (dummy),All shape + MODWT + CEEMDAN,8,35,0.24
+Chance (dummy),All shape + MODWT + CEEMDAN,9,35,0.22666666666666666
+Chance (dummy),All shape + MODWT + CEEMDAN,10,35,0.13666666666666666
+Chance (dummy),All shape + MODWT + CEEMDAN,11,35,0.2033333333333333
+Chance (dummy),All shape + MODWT + CEEMDAN,12,35,0.3733333333333333
+Chance (dummy),All shape + MODWT + CEEMDAN,13,35,0.18333333333333332
+Chance (dummy),All shape + MODWT + CEEMDAN,14,35,0.24666666666666665
+Chance (dummy),All shape + MODWT + CEEMDAN,15,35,0.13999999999999999
+Chance (dummy),All shape + MODWT + CEEMDAN,16,35,0.30666666666666664
+Chance (dummy),All shape + MODWT + CEEMDAN,17,35,0.2033333333333333
+Chance (dummy),All shape + MODWT + CEEMDAN,18,35,0.1633333333333333
+Chance (dummy),All shape + MODWT + CEEMDAN,19,35,0.19666666666666666
+Chance (dummy),All shape + MODWT + CEEMDAN,20,35,0.18666666666666668
+Chance (dummy),All shape + MODWT + CEEMDAN,21,35,0.026666666666666665
+Chance (dummy),All shape + MODWT + CEEMDAN,22,35,0.17666666666666664
+Chance (dummy),All shape + MODWT + CEEMDAN,23,35,0.21000000000000002
+Chance (dummy),All shape + MODWT + CEEMDAN,24,35,0.24666666666666665
+Chance (dummy),All shape + texture,0,35,0.33999999999999997
+Chance (dummy),All shape + texture,1,35,0.24
+Chance (dummy),All shape + texture,2,35,0.19666666666666666
+Chance (dummy),All shape + texture,3,35,0.25666666666666665
+Chance (dummy),All shape + texture,4,35,0.29999999999999993
+Chance (dummy),All shape + texture,5,35,0.26999999999999996
+Chance (dummy),All shape + texture,6,35,0.27666666666666667
+Chance (dummy),All shape + texture,7,35,0.24333333333333332
+Chance (dummy),All shape + texture,8,35,0.24
+Chance (dummy),All shape + texture,9,35,0.22666666666666666
+Chance (dummy),All shape + texture,10,35,0.13666666666666666
+Chance (dummy),All shape + texture,11,35,0.2033333333333333
+Chance (dummy),All shape + texture,12,35,0.3733333333333333
+Chance (dummy),All shape + texture,13,35,0.18333333333333332
+Chance (dummy),All shape + texture,14,35,0.24666666666666665
+Chance (dummy),All shape + texture,15,35,0.13999999999999999
+Chance (dummy),All shape + texture,16,35,0.30666666666666664
+Chance (dummy),All shape + texture,17,35,0.2033333333333333
+Chance (dummy),All shape + texture,18,35,0.1633333333333333
+Chance (dummy),All shape + texture,19,35,0.19666666666666666
+Chance (dummy),All shape + texture,20,35,0.18666666666666668
+Chance (dummy),All shape + texture,21,35,0.026666666666666665
+Chance (dummy),All shape + texture,22,35,0.17666666666666664
+Chance (dummy),All shape + texture,23,35,0.21000000000000002
+Chance (dummy),All shape + texture,24,35,0.24666666666666665
+Chance (dummy),CDFD,0,35,0.33999999999999997
+Chance (dummy),CDFD,1,35,0.24
+Chance (dummy),CDFD,2,35,0.19666666666666666
+Chance (dummy),CDFD,3,35,0.25666666666666665
+Chance (dummy),CDFD,4,35,0.29999999999999993
+Chance (dummy),CDFD,5,35,0.26999999999999996
+Chance (dummy),CDFD,6,35,0.27666666666666667
+Chance (dummy),CDFD,7,35,0.24333333333333332
+Chance (dummy),CDFD,8,35,0.24
+Chance (dummy),CDFD,9,35,0.22666666666666666
+Chance (dummy),CDFD,10,35,0.13666666666666666
+Chance (dummy),CDFD,11,35,0.2033333333333333
+Chance (dummy),CDFD,12,35,0.3733333333333333
+Chance (dummy),CDFD,13,35,0.18333333333333332
+Chance (dummy),CDFD,14,35,0.24666666666666665
+Chance (dummy),CDFD,15,35,0.13999999999999999
+Chance (dummy),CDFD,16,35,0.30666666666666664
+Chance (dummy),CDFD,17,35,0.2033333333333333
+Chance (dummy),CDFD,18,35,0.1633333333333333
+Chance (dummy),CDFD,19,35,0.19666666666666666
+Chance (dummy),CDFD,20,35,0.18666666666666668
+Chance (dummy),CDFD,21,35,0.026666666666666665
+Chance (dummy),CDFD,22,35,0.17666666666666664
+Chance (dummy),CDFD,23,35,0.21000000000000002
+Chance (dummy),CDFD,24,35,0.24666666666666665
+Chance (dummy),CEEMDAN,0,35,0.33999999999999997
+Chance (dummy),CEEMDAN,1,35,0.24
+Chance (dummy),CEEMDAN,2,35,0.19666666666666666
+Chance (dummy),CEEMDAN,3,35,0.25666666666666665
+Chance (dummy),CEEMDAN,4,35,0.29999999999999993
+Chance (dummy),CEEMDAN,5,35,0.26999999999999996
+Chance (dummy),CEEMDAN,6,35,0.27666666666666667
+Chance (dummy),CEEMDAN,7,35,0.24333333333333332
+Chance (dummy),CEEMDAN,8,35,0.24
+Chance (dummy),CEEMDAN,9,35,0.22666666666666666
+Chance (dummy),CEEMDAN,10,35,0.13666666666666666
+Chance (dummy),CEEMDAN,11,35,0.2033333333333333
+Chance (dummy),CEEMDAN,12,35,0.3733333333333333
+Chance (dummy),CEEMDAN,13,35,0.18333333333333332
+Chance (dummy),CEEMDAN,14,35,0.24666666666666665
+Chance (dummy),CEEMDAN,15,35,0.13999999999999999
+Chance (dummy),CEEMDAN,16,35,0.30666666666666664
+Chance (dummy),CEEMDAN,17,35,0.2033333333333333
+Chance (dummy),CEEMDAN,18,35,0.1633333333333333
+Chance (dummy),CEEMDAN,19,35,0.19666666666666666
+Chance (dummy),CEEMDAN,20,35,0.18666666666666668
+Chance (dummy),CEEMDAN,21,35,0.026666666666666665
+Chance (dummy),CEEMDAN,22,35,0.17666666666666664
+Chance (dummy),CEEMDAN,23,35,0.21000000000000002
+Chance (dummy),CEEMDAN,24,35,0.24666666666666665
+Chance (dummy),ConvNeXt-T (RGB),0,35,0.33999999999999997
+Chance (dummy),ConvNeXt-T (RGB),1,35,0.24
+Chance (dummy),ConvNeXt-T (RGB),2,35,0.19666666666666666
+Chance (dummy),ConvNeXt-T (RGB),3,35,0.25666666666666665
+Chance (dummy),ConvNeXt-T (RGB),4,35,0.29999999999999993
+Chance (dummy),ConvNeXt-T (RGB),5,35,0.26999999999999996
+Chance (dummy),ConvNeXt-T (RGB),6,35,0.27666666666666667
+Chance (dummy),ConvNeXt-T (RGB),7,35,0.24333333333333332
+Chance (dummy),ConvNeXt-T (RGB),8,35,0.24
+Chance (dummy),ConvNeXt-T (RGB),9,35,0.22666666666666666
+Chance (dummy),ConvNeXt-T (RGB),10,35,0.13666666666666666
+Chance (dummy),ConvNeXt-T (RGB),11,35,0.2033333333333333
+Chance (dummy),ConvNeXt-T (RGB),12,35,0.3733333333333333
+Chance (dummy),ConvNeXt-T (RGB),13,35,0.18333333333333332
+Chance (dummy),ConvNeXt-T (RGB),14,35,0.24666666666666665
+Chance (dummy),ConvNeXt-T (RGB),15,35,0.13999999999999999
+Chance (dummy),ConvNeXt-T (RGB),16,35,0.30666666666666664
+Chance (dummy),ConvNeXt-T (RGB),17,35,0.2033333333333333
+Chance (dummy),ConvNeXt-T (RGB),18,35,0.1633333333333333
+Chance (dummy),ConvNeXt-T (RGB),19,35,0.19666666666666666
+Chance (dummy),ConvNeXt-T (RGB),20,35,0.18666666666666668
+Chance (dummy),ConvNeXt-T (RGB),21,35,0.026666666666666665
+Chance (dummy),ConvNeXt-T (RGB),22,35,0.17666666666666664
+Chance (dummy),ConvNeXt-T (RGB),23,35,0.21000000000000002
+Chance (dummy),ConvNeXt-T (RGB),24,35,0.24666666666666665
+Chance (dummy),ConvNeXt-T (silhouette),0,35,0.33999999999999997
+Chance (dummy),ConvNeXt-T (silhouette),1,35,0.24
+Chance (dummy),ConvNeXt-T (silhouette),2,35,0.19666666666666666
+Chance (dummy),ConvNeXt-T (silhouette),3,35,0.25666666666666665
+Chance (dummy),ConvNeXt-T (silhouette),4,35,0.29999999999999993
+Chance (dummy),ConvNeXt-T (silhouette),5,35,0.26999999999999996
+Chance (dummy),ConvNeXt-T (silhouette),6,35,0.27666666666666667
+Chance (dummy),ConvNeXt-T (silhouette),7,35,0.24333333333333332
+Chance (dummy),ConvNeXt-T (silhouette),8,35,0.24
+Chance (dummy),ConvNeXt-T (silhouette),9,35,0.22666666666666666
+Chance (dummy),ConvNeXt-T (silhouette),10,35,0.13666666666666666
+Chance (dummy),ConvNeXt-T (silhouette),11,35,0.2033333333333333
+Chance (dummy),ConvNeXt-T (silhouette),12,35,0.3733333333333333
+Chance (dummy),ConvNeXt-T (silhouette),13,35,0.18333333333333332
+Chance (dummy),ConvNeXt-T (silhouette),14,35,0.24666666666666665
+Chance (dummy),ConvNeXt-T (silhouette),15,35,0.13999999999999999
+Chance (dummy),ConvNeXt-T (silhouette),16,35,0.30666666666666664
+Chance (dummy),ConvNeXt-T (silhouette),17,35,0.2033333333333333
+Chance (dummy),ConvNeXt-T (silhouette),18,35,0.1633333333333333
+Chance (dummy),ConvNeXt-T (silhouette),19,35,0.19666666666666666
+Chance (dummy),ConvNeXt-T (silhouette),20,35,0.18666666666666668
+Chance (dummy),ConvNeXt-T (silhouette),21,35,0.026666666666666665
+Chance (dummy),ConvNeXt-T (silhouette),22,35,0.17666666666666664
+Chance (dummy),ConvNeXt-T (silhouette),23,35,0.21000000000000002
+Chance (dummy),ConvNeXt-T (silhouette),24,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (RGB),0,35,0.33999999999999997
+Chance (dummy),DINOv2 ViT-B/14 (RGB),1,35,0.24
+Chance (dummy),DINOv2 ViT-B/14 (RGB),2,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (RGB),3,35,0.25666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (RGB),4,35,0.29999999999999993
+Chance (dummy),DINOv2 ViT-B/14 (RGB),5,35,0.26999999999999996
+Chance (dummy),DINOv2 ViT-B/14 (RGB),6,35,0.27666666666666667
+Chance (dummy),DINOv2 ViT-B/14 (RGB),7,35,0.24333333333333332
+Chance (dummy),DINOv2 ViT-B/14 (RGB),8,35,0.24
+Chance (dummy),DINOv2 ViT-B/14 (RGB),9,35,0.22666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (RGB),10,35,0.13666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (RGB),11,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-B/14 (RGB),12,35,0.3733333333333333
+Chance (dummy),DINOv2 ViT-B/14 (RGB),13,35,0.18333333333333332
+Chance (dummy),DINOv2 ViT-B/14 (RGB),14,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (RGB),15,35,0.13999999999999999
+Chance (dummy),DINOv2 ViT-B/14 (RGB),16,35,0.30666666666666664
+Chance (dummy),DINOv2 ViT-B/14 (RGB),17,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-B/14 (RGB),18,35,0.1633333333333333
+Chance (dummy),DINOv2 ViT-B/14 (RGB),19,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (RGB),20,35,0.18666666666666668
+Chance (dummy),DINOv2 ViT-B/14 (RGB),21,35,0.026666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (RGB),22,35,0.17666666666666664
+Chance (dummy),DINOv2 ViT-B/14 (RGB),23,35,0.21000000000000002
+Chance (dummy),DINOv2 ViT-B/14 (RGB),24,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),0,35,0.33999999999999997
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),1,35,0.24
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),2,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),3,35,0.25666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),4,35,0.29999999999999993
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),5,35,0.26999999999999996
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),6,35,0.27666666666666667
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),7,35,0.24333333333333332
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),8,35,0.24
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),9,35,0.22666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),10,35,0.13666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),11,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),12,35,0.3733333333333333
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),13,35,0.18333333333333332
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),14,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),15,35,0.13999999999999999
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),16,35,0.30666666666666664
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),17,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),18,35,0.1633333333333333
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),19,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),20,35,0.18666666666666668
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),21,35,0.026666666666666665
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),22,35,0.17666666666666664
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),23,35,0.21000000000000002
+Chance (dummy),DINOv2 ViT-B/14 (silhouette),24,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (RGB),0,35,0.33999999999999997
+Chance (dummy),DINOv2 ViT-S/14 (RGB),1,35,0.24
+Chance (dummy),DINOv2 ViT-S/14 (RGB),2,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (RGB),3,35,0.25666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (RGB),4,35,0.29999999999999993
+Chance (dummy),DINOv2 ViT-S/14 (RGB),5,35,0.26999999999999996
+Chance (dummy),DINOv2 ViT-S/14 (RGB),6,35,0.27666666666666667
+Chance (dummy),DINOv2 ViT-S/14 (RGB),7,35,0.24333333333333332
+Chance (dummy),DINOv2 ViT-S/14 (RGB),8,35,0.24
+Chance (dummy),DINOv2 ViT-S/14 (RGB),9,35,0.22666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (RGB),10,35,0.13666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (RGB),11,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-S/14 (RGB),12,35,0.3733333333333333
+Chance (dummy),DINOv2 ViT-S/14 (RGB),13,35,0.18333333333333332
+Chance (dummy),DINOv2 ViT-S/14 (RGB),14,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (RGB),15,35,0.13999999999999999
+Chance (dummy),DINOv2 ViT-S/14 (RGB),16,35,0.30666666666666664
+Chance (dummy),DINOv2 ViT-S/14 (RGB),17,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-S/14 (RGB),18,35,0.1633333333333333
+Chance (dummy),DINOv2 ViT-S/14 (RGB),19,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (RGB),20,35,0.18666666666666668
+Chance (dummy),DINOv2 ViT-S/14 (RGB),21,35,0.026666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (RGB),22,35,0.17666666666666664
+Chance (dummy),DINOv2 ViT-S/14 (RGB),23,35,0.21000000000000002
+Chance (dummy),DINOv2 ViT-S/14 (RGB),24,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),0,35,0.33999999999999997
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),1,35,0.24
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),2,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),3,35,0.25666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),4,35,0.29999999999999993
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),5,35,0.26999999999999996
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),6,35,0.27666666666666667
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),7,35,0.24333333333333332
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),8,35,0.24
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),9,35,0.22666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),10,35,0.13666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),11,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),12,35,0.3733333333333333
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),13,35,0.18333333333333332
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),14,35,0.24666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),15,35,0.13999999999999999
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),16,35,0.30666666666666664
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),17,35,0.2033333333333333
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),18,35,0.1633333333333333
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),19,35,0.19666666666666666
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),20,35,0.18666666666666668
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),21,35,0.026666666666666665
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),22,35,0.17666666666666664
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),23,35,0.21000000000000002
+Chance (dummy),DINOv2 ViT-S/14 (silhouette),24,35,0.24666666666666665
+Chance (dummy),EFA,0,35,0.33999999999999997
+Chance (dummy),EFA,1,35,0.24
+Chance (dummy),EFA,2,35,0.19666666666666666
+Chance (dummy),EFA,3,35,0.25666666666666665
+Chance (dummy),EFA,4,35,0.29999999999999993
+Chance (dummy),EFA,5,35,0.26999999999999996
+Chance (dummy),EFA,6,35,0.27666666666666667
+Chance (dummy),EFA,7,35,0.24333333333333332
+Chance (dummy),EFA,8,35,0.24
+Chance (dummy),EFA,9,35,0.22666666666666666
+Chance (dummy),EFA,10,35,0.13666666666666666
+Chance (dummy),EFA,11,35,0.2033333333333333
+Chance (dummy),EFA,12,35,0.3733333333333333
+Chance (dummy),EFA,13,35,0.18333333333333332
+Chance (dummy),EFA,14,35,0.24666666666666665
+Chance (dummy),EFA,15,35,0.13999999999999999
+Chance (dummy),EFA,16,35,0.30666666666666664
+Chance (dummy),EFA,17,35,0.2033333333333333
+Chance (dummy),EFA,18,35,0.1633333333333333
+Chance (dummy),EFA,19,35,0.19666666666666666
+Chance (dummy),EFA,20,35,0.18666666666666668
+Chance (dummy),EFA,21,35,0.026666666666666665
+Chance (dummy),EFA,22,35,0.17666666666666664
+Chance (dummy),EFA,23,35,0.21000000000000002
+Chance (dummy),EFA,24,35,0.24666666666666665
+Chance (dummy),MODWT,0,35,0.33999999999999997
+Chance (dummy),MODWT,1,35,0.24
+Chance (dummy),MODWT,2,35,0.19666666666666666
+Chance (dummy),MODWT,3,35,0.25666666666666665
+Chance (dummy),MODWT,4,35,0.29999999999999993
+Chance (dummy),MODWT,5,35,0.26999999999999996
+Chance (dummy),MODWT,6,35,0.27666666666666667
+Chance (dummy),MODWT,7,35,0.24333333333333332
+Chance (dummy),MODWT,8,35,0.24
+Chance (dummy),MODWT,9,35,0.22666666666666666
+Chance (dummy),MODWT,10,35,0.13666666666666666
+Chance (dummy),MODWT,11,35,0.2033333333333333
+Chance (dummy),MODWT,12,35,0.3733333333333333
+Chance (dummy),MODWT,13,35,0.18333333333333332
+Chance (dummy),MODWT,14,35,0.24666666666666665
+Chance (dummy),MODWT,15,35,0.13999999999999999
+Chance (dummy),MODWT,16,35,0.30666666666666664
+Chance (dummy),MODWT,17,35,0.2033333333333333
+Chance (dummy),MODWT,18,35,0.1633333333333333
+Chance (dummy),MODWT,19,35,0.19666666666666666
+Chance (dummy),MODWT,20,35,0.18666666666666668
+Chance (dummy),MODWT,21,35,0.026666666666666665
+Chance (dummy),MODWT,22,35,0.17666666666666664
+Chance (dummy),MODWT,23,35,0.21000000000000002
+Chance (dummy),MODWT,24,35,0.24666666666666665
+Chance (dummy),MODWT + CEEMDAN,0,35,0.33999999999999997
+Chance (dummy),MODWT + CEEMDAN,1,35,0.24
+Chance (dummy),MODWT + CEEMDAN,2,35,0.19666666666666666
+Chance (dummy),MODWT + CEEMDAN,3,35,0.25666666666666665
+Chance (dummy),MODWT + CEEMDAN,4,35,0.29999999999999993
+Chance (dummy),MODWT + CEEMDAN,5,35,0.26999999999999996
+Chance (dummy),MODWT + CEEMDAN,6,35,0.27666666666666667
+Chance (dummy),MODWT + CEEMDAN,7,35,0.24333333333333332
+Chance (dummy),MODWT + CEEMDAN,8,35,0.24
+Chance (dummy),MODWT + CEEMDAN,9,35,0.22666666666666666
+Chance (dummy),MODWT + CEEMDAN,10,35,0.13666666666666666
+Chance (dummy),MODWT + CEEMDAN,11,35,0.2033333333333333
+Chance (dummy),MODWT + CEEMDAN,12,35,0.3733333333333333
+Chance (dummy),MODWT + CEEMDAN,13,35,0.18333333333333332
+Chance (dummy),MODWT + CEEMDAN,14,35,0.24666666666666665
+Chance (dummy),MODWT + CEEMDAN,15,35,0.13999999999999999
+Chance (dummy),MODWT + CEEMDAN,16,35,0.30666666666666664
+Chance (dummy),MODWT + CEEMDAN,17,35,0.2033333333333333
+Chance (dummy),MODWT + CEEMDAN,18,35,0.1633333333333333
+Chance (dummy),MODWT + CEEMDAN,19,35,0.19666666666666666
+Chance (dummy),MODWT + CEEMDAN,20,35,0.18666666666666668
+Chance (dummy),MODWT + CEEMDAN,21,35,0.026666666666666665
+Chance (dummy),MODWT + CEEMDAN,22,35,0.17666666666666664
+Chance (dummy),MODWT + CEEMDAN,23,35,0.21000000000000002
+Chance (dummy),MODWT + CEEMDAN,24,35,0.24666666666666665
+Chance (dummy),ResNet-50 (RGB),0,35,0.33999999999999997
+Chance (dummy),ResNet-50 (RGB),1,35,0.24
+Chance (dummy),ResNet-50 (RGB),2,35,0.19666666666666666
+Chance (dummy),ResNet-50 (RGB),3,35,0.25666666666666665
+Chance (dummy),ResNet-50 (RGB),4,35,0.29999999999999993
+Chance (dummy),ResNet-50 (RGB),5,35,0.26999999999999996
+Chance (dummy),ResNet-50 (RGB),6,35,0.27666666666666667
+Chance (dummy),ResNet-50 (RGB),7,35,0.24333333333333332
+Chance (dummy),ResNet-50 (RGB),8,35,0.24
+Chance (dummy),ResNet-50 (RGB),9,35,0.22666666666666666
+Chance (dummy),ResNet-50 (RGB),10,35,0.13666666666666666
+Chance (dummy),ResNet-50 (RGB),11,35,0.2033333333333333
+Chance (dummy),ResNet-50 (RGB),12,35,0.3733333333333333
+Chance (dummy),ResNet-50 (RGB),13,35,0.18333333333333332
+Chance (dummy),ResNet-50 (RGB),14,35,0.24666666666666665
+Chance (dummy),ResNet-50 (RGB),15,35,0.13999999999999999
+Chance (dummy),ResNet-50 (RGB),16,35,0.30666666666666664
+Chance (dummy),ResNet-50 (RGB),17,35,0.2033333333333333
+Chance (dummy),ResNet-50 (RGB),18,35,0.1633333333333333
+Chance (dummy),ResNet-50 (RGB),19,35,0.19666666666666666
+Chance (dummy),ResNet-50 (RGB),20,35,0.18666666666666668
+Chance (dummy),ResNet-50 (RGB),21,35,0.026666666666666665
+Chance (dummy),ResNet-50 (RGB),22,35,0.17666666666666664
+Chance (dummy),ResNet-50 (RGB),23,35,0.21000000000000002
+Chance (dummy),ResNet-50 (RGB),24,35,0.24666666666666665
+Chance (dummy),ResNet-50 (silhouette),0,35,0.33999999999999997
+Chance (dummy),ResNet-50 (silhouette),1,35,0.24
+Chance (dummy),ResNet-50 (silhouette),2,35,0.19666666666666666
+Chance (dummy),ResNet-50 (silhouette),3,35,0.25666666666666665
+Chance (dummy),ResNet-50 (silhouette),4,35,0.29999999999999993
+Chance (dummy),ResNet-50 (silhouette),5,35,0.26999999999999996
+Chance (dummy),ResNet-50 (silhouette),6,35,0.27666666666666667
+Chance (dummy),ResNet-50 (silhouette),7,35,0.24333333333333332
+Chance (dummy),ResNet-50 (silhouette),8,35,0.24
+Chance (dummy),ResNet-50 (silhouette),9,35,0.22666666666666666
+Chance (dummy),ResNet-50 (silhouette),10,35,0.13666666666666666
+Chance (dummy),ResNet-50 (silhouette),11,35,0.2033333333333333
+Chance (dummy),ResNet-50 (silhouette),12,35,0.3733333333333333
+Chance (dummy),ResNet-50 (silhouette),13,35,0.18333333333333332
+Chance (dummy),ResNet-50 (silhouette),14,35,0.24666666666666665
+Chance (dummy),ResNet-50 (silhouette),15,35,0.13999999999999999
+Chance (dummy),ResNet-50 (silhouette),16,35,0.30666666666666664
+Chance (dummy),ResNet-50 (silhouette),17,35,0.2033333333333333
+Chance (dummy),ResNet-50 (silhouette),18,35,0.1633333333333333
+Chance (dummy),ResNet-50 (silhouette),19,35,0.19666666666666666
+Chance (dummy),ResNet-50 (silhouette),20,35,0.18666666666666668
+Chance (dummy),ResNet-50 (silhouette),21,35,0.026666666666666665
+Chance (dummy),ResNet-50 (silhouette),22,35,0.17666666666666664
+Chance (dummy),ResNet-50 (silhouette),23,35,0.21000000000000002
+Chance (dummy),ResNet-50 (silhouette),24,35,0.24666666666666665
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,0,35,0.33999999999999997
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,1,35,0.24
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,2,35,0.19666666666666666
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,3,35,0.25666666666666665
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,4,35,0.29999999999999993
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,5,35,0.26999999999999996
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,6,35,0.27666666666666667
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,7,35,0.24333333333333332
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,8,35,0.24
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,9,35,0.22666666666666666
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,10,35,0.13666666666666666
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,11,35,0.2033333333333333
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,12,35,0.3733333333333333
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,13,35,0.18333333333333332
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,14,35,0.24666666666666665
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,15,35,0.13999999999999999
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,16,35,0.30666666666666664
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,17,35,0.2033333333333333
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,18,35,0.1633333333333333
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,19,35,0.19666666666666666
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,20,35,0.18666666666666668
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,21,35,0.026666666666666665
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,22,35,0.17666666666666664
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,23,35,0.21000000000000002
+Chance (dummy),Shape + decomposition + DINOv2-B silhouette,24,35,0.24666666666666665
+Chance (dummy),Shape indices,0,35,0.33999999999999997
+Chance (dummy),Shape indices,1,35,0.24
+Chance (dummy),Shape indices,2,35,0.19666666666666666
+Chance (dummy),Shape indices,3,35,0.25666666666666665
+Chance (dummy),Shape indices,4,35,0.29999999999999993
+Chance (dummy),Shape indices,5,35,0.26999999999999996
+Chance (dummy),Shape indices,6,35,0.27666666666666667
+Chance (dummy),Shape indices,7,35,0.24333333333333332
+Chance (dummy),Shape indices,8,35,0.24
+Chance (dummy),Shape indices,9,35,0.22666666666666666
+Chance (dummy),Shape indices,10,35,0.13666666666666666
+Chance (dummy),Shape indices,11,35,0.2033333333333333
+Chance (dummy),Shape indices,12,35,0.3733333333333333
+Chance (dummy),Shape indices,13,35,0.18333333333333332
+Chance (dummy),Shape indices,14,35,0.24666666666666665
+Chance (dummy),Shape indices,15,35,0.13999999999999999
+Chance (dummy),Shape indices,16,35,0.30666666666666664
+Chance (dummy),Shape indices,17,35,0.2033333333333333
+Chance (dummy),Shape indices,18,35,0.1633333333333333
+Chance (dummy),Shape indices,19,35,0.19666666666666666
+Chance (dummy),Shape indices,20,35,0.18666666666666668
+Chance (dummy),Shape indices,21,35,0.026666666666666665
+Chance (dummy),Shape indices,22,35,0.17666666666666664
+Chance (dummy),Shape indices,23,35,0.21000000000000002
+Chance (dummy),Shape indices,24,35,0.24666666666666665
+LDA,All shape,0,35,1.0
+LDA,All shape,1,35,1.0
+LDA,All shape,2,35,1.0
+LDA,All shape,3,35,0.9666666666666668
+LDA,All shape,4,35,1.0
+LDA,All shape,5,35,1.0
+LDA,All shape,6,35,1.0
+LDA,All shape,7,35,1.0
+LDA,All shape,8,35,1.0
+LDA,All shape,9,35,0.9666666666666668
+LDA,All shape,10,35,1.0
+LDA,All shape,11,35,1.0
+LDA,All shape,12,35,1.0
+LDA,All shape,13,35,1.0
+LDA,All shape,14,35,1.0
+LDA,All shape,15,35,1.0
+LDA,All shape,16,35,0.9666666666666668
+LDA,All shape,17,35,0.9533333333333334
+LDA,All shape,18,35,1.0
+LDA,All shape,19,35,1.0
+LDA,All shape,20,35,1.0
+LDA,All shape,21,35,1.0
+LDA,All shape,22,35,0.9666666666666668
+LDA,All shape,23,35,1.0
+LDA,All shape,24,35,1.0
+LDA,All shape + MODWT + CEEMDAN,0,35,1.0
+LDA,All shape + MODWT + CEEMDAN,1,35,1.0
+LDA,All shape + MODWT + CEEMDAN,2,35,1.0
+LDA,All shape + MODWT + CEEMDAN,3,35,1.0
+LDA,All shape + MODWT + CEEMDAN,4,35,1.0
+LDA,All shape + MODWT + CEEMDAN,5,35,1.0
+LDA,All shape + MODWT + CEEMDAN,6,35,1.0
+LDA,All shape + MODWT + CEEMDAN,7,35,1.0
+LDA,All shape + MODWT + CEEMDAN,8,35,1.0
+LDA,All shape + MODWT + CEEMDAN,9,35,1.0
+LDA,All shape + MODWT + CEEMDAN,10,35,1.0
+LDA,All shape + MODWT + CEEMDAN,11,35,1.0
+LDA,All shape + MODWT + CEEMDAN,12,35,1.0
+LDA,All shape + MODWT + CEEMDAN,13,35,1.0
+LDA,All shape + MODWT + CEEMDAN,14,35,1.0
+LDA,All shape + MODWT + CEEMDAN,15,35,1.0
+LDA,All shape + MODWT + CEEMDAN,16,35,1.0
+LDA,All shape + MODWT + CEEMDAN,17,35,1.0
+LDA,All shape + MODWT + CEEMDAN,18,35,1.0
+LDA,All shape + MODWT + CEEMDAN,19,35,1.0
+LDA,All shape + MODWT + CEEMDAN,20,35,1.0
+LDA,All shape + MODWT + CEEMDAN,21,35,1.0
+LDA,All shape + MODWT + CEEMDAN,22,35,1.0
+LDA,All shape + MODWT + CEEMDAN,23,35,1.0
+LDA,All shape + MODWT + CEEMDAN,24,35,1.0
+LDA,All shape + texture,0,35,1.0
+LDA,All shape + texture,1,35,1.0
+LDA,All shape + texture,2,35,1.0
+LDA,All shape + texture,3,35,0.9666666666666668
+LDA,All shape + texture,4,35,1.0
+LDA,All shape + texture,5,35,1.0
+LDA,All shape + texture,6,35,1.0
+LDA,All shape + texture,7,35,1.0
+LDA,All shape + texture,8,35,1.0
+LDA,All shape + texture,9,35,1.0
+LDA,All shape + texture,10,35,1.0
+LDA,All shape + texture,11,35,1.0
+LDA,All shape + texture,12,35,1.0
+LDA,All shape + texture,13,35,1.0
+LDA,All shape + texture,14,35,1.0
+LDA,All shape + texture,15,35,1.0
+LDA,All shape + texture,16,35,1.0
+LDA,All shape + texture,17,35,0.9533333333333334
+LDA,All shape + texture,18,35,1.0
+LDA,All shape + texture,19,35,1.0
+LDA,All shape + texture,20,35,1.0
+LDA,All shape + texture,21,35,1.0
+LDA,All shape + texture,22,35,0.9666666666666668
+LDA,All shape + texture,23,35,1.0
+LDA,All shape + texture,24,35,1.0
+LDA,CDFD,0,35,1.0
+LDA,CDFD,1,35,0.9666666666666668
+LDA,CDFD,2,35,0.9666666666666668
+LDA,CDFD,3,35,0.9666666666666668
+LDA,CDFD,4,35,1.0
+LDA,CDFD,5,35,1.0
+LDA,CDFD,6,35,1.0
+LDA,CDFD,7,35,0.9666666666666668
+LDA,CDFD,8,35,0.9666666666666668
+LDA,CDFD,9,35,0.9666666666666668
+LDA,CDFD,10,35,1.0
+LDA,CDFD,11,35,0.9666666666666668
+LDA,CDFD,12,35,1.0
+LDA,CDFD,13,35,1.0
+LDA,CDFD,14,35,1.0
+LDA,CDFD,15,35,0.9666666666666668
+LDA,CDFD,16,35,0.9666666666666668
+LDA,CDFD,17,35,0.9533333333333334
+LDA,CDFD,18,35,0.9666666666666668
+LDA,CDFD,19,35,1.0
+LDA,CDFD,20,35,1.0
+LDA,CDFD,21,35,0.9666666666666668
+LDA,CDFD,22,35,0.9333333333333332
+LDA,CDFD,23,35,0.9666666666666668
+LDA,CDFD,24,35,1.0
+LDA,CEEMDAN,0,35,0.8266666666666668
+LDA,CEEMDAN,1,35,0.8533333333333333
+LDA,CEEMDAN,2,35,0.8533333333333333
+LDA,CEEMDAN,3,35,0.8033333333333333
+LDA,CEEMDAN,4,35,0.8033333333333333
+LDA,CEEMDAN,5,35,0.74
+LDA,CEEMDAN,6,35,0.8400000000000001
+LDA,CEEMDAN,7,35,0.79
+LDA,CEEMDAN,8,35,0.79
+LDA,CEEMDAN,9,35,0.8033333333333333
+LDA,CEEMDAN,10,35,0.79
+LDA,CEEMDAN,11,35,0.8033333333333333
+LDA,CEEMDAN,12,35,0.79
+LDA,CEEMDAN,13,35,0.79
+LDA,CEEMDAN,14,35,0.7766666666666667
+LDA,CEEMDAN,15,35,0.8400000000000001
+LDA,CEEMDAN,16,35,0.7533333333333333
+LDA,CEEMDAN,17,35,0.79
+LDA,CEEMDAN,18,35,0.79
+LDA,CEEMDAN,19,35,0.8033333333333333
+LDA,CEEMDAN,20,35,0.8033333333333333
+LDA,CEEMDAN,21,35,0.8033333333333333
+LDA,CEEMDAN,22,35,0.8033333333333333
+LDA,CEEMDAN,23,35,0.8033333333333333
+LDA,CEEMDAN,24,35,0.8033333333333333
+LDA,ConvNeXt-T (RGB),0,35,1.0
+LDA,ConvNeXt-T (RGB),1,35,1.0
+LDA,ConvNeXt-T (RGB),2,35,1.0
+LDA,ConvNeXt-T (RGB),3,35,1.0
+LDA,ConvNeXt-T (RGB),4,35,1.0
+LDA,ConvNeXt-T (RGB),5,35,1.0
+LDA,ConvNeXt-T (RGB),6,35,1.0
+LDA,ConvNeXt-T (RGB),7,35,1.0
+LDA,ConvNeXt-T (RGB),8,35,1.0
+LDA,ConvNeXt-T (RGB),9,35,1.0
+LDA,ConvNeXt-T (RGB),10,35,1.0
+LDA,ConvNeXt-T (RGB),11,35,1.0
+LDA,ConvNeXt-T (RGB),12,35,1.0
+LDA,ConvNeXt-T (RGB),13,35,1.0
+LDA,ConvNeXt-T (RGB),14,35,1.0
+LDA,ConvNeXt-T (RGB),15,35,1.0
+LDA,ConvNeXt-T (RGB),16,35,1.0
+LDA,ConvNeXt-T (RGB),17,35,1.0
+LDA,ConvNeXt-T (RGB),18,35,1.0
+LDA,ConvNeXt-T (RGB),19,35,1.0
+LDA,ConvNeXt-T (RGB),20,35,1.0
+LDA,ConvNeXt-T (RGB),21,35,1.0
+LDA,ConvNeXt-T (RGB),22,35,1.0
+LDA,ConvNeXt-T (RGB),23,35,1.0
+LDA,ConvNeXt-T (RGB),24,35,1.0
+LDA,ConvNeXt-T (silhouette),0,35,1.0
+LDA,ConvNeXt-T (silhouette),1,35,1.0
+LDA,ConvNeXt-T (silhouette),2,35,1.0
+LDA,ConvNeXt-T (silhouette),3,35,1.0
+LDA,ConvNeXt-T (silhouette),4,35,1.0
+LDA,ConvNeXt-T (silhouette),5,35,1.0
+LDA,ConvNeXt-T (silhouette),6,35,1.0
+LDA,ConvNeXt-T (silhouette),7,35,1.0
+LDA,ConvNeXt-T (silhouette),8,35,1.0
+LDA,ConvNeXt-T (silhouette),9,35,1.0
+LDA,ConvNeXt-T (silhouette),10,35,1.0
+LDA,ConvNeXt-T (silhouette),11,35,1.0
+LDA,ConvNeXt-T (silhouette),12,35,1.0
+LDA,ConvNeXt-T (silhouette),13,35,1.0
+LDA,ConvNeXt-T (silhouette),14,35,1.0
+LDA,ConvNeXt-T (silhouette),15,35,1.0
+LDA,ConvNeXt-T (silhouette),16,35,1.0
+LDA,ConvNeXt-T (silhouette),17,35,1.0
+LDA,ConvNeXt-T (silhouette),18,35,1.0
+LDA,ConvNeXt-T (silhouette),19,35,1.0
+LDA,ConvNeXt-T (silhouette),20,35,1.0
+LDA,ConvNeXt-T (silhouette),21,35,1.0
+LDA,ConvNeXt-T (silhouette),22,35,1.0
+LDA,ConvNeXt-T (silhouette),23,35,1.0
+LDA,ConvNeXt-T (silhouette),24,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),0,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),1,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),2,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),3,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),4,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),5,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),6,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),7,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),8,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),9,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),10,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),11,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),12,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),13,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),14,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),15,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),16,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),17,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),18,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),19,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),20,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),21,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),22,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),23,35,1.0
+LDA,DINOv2 ViT-B/14 (RGB),24,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),0,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),1,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),2,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),3,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),4,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),5,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),6,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),7,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),8,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),9,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),10,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),11,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),12,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),13,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),14,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),15,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),16,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),17,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),18,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),19,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),20,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),21,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),22,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),23,35,1.0
+LDA,DINOv2 ViT-B/14 (silhouette),24,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),0,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),1,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),2,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),3,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),4,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),5,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),6,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),7,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),8,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),9,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),10,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),11,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),12,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),13,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),14,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),15,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),16,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),17,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),18,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),19,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),20,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),21,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),22,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),23,35,1.0
+LDA,DINOv2 ViT-S/14 (RGB),24,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),0,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),1,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),2,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),3,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),4,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),5,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),6,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),7,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),8,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),9,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),10,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),11,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),12,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),13,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),14,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),15,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),16,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),17,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),18,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),19,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),20,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),21,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),22,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),23,35,1.0
+LDA,DINOv2 ViT-S/14 (silhouette),24,35,1.0
+LDA,EFA,0,35,0.9066666666666666
+LDA,EFA,1,35,0.9333333333333332
+LDA,EFA,2,35,0.9333333333333332
+LDA,EFA,3,35,0.9199999999999999
+LDA,EFA,4,35,0.9333333333333332
+LDA,EFA,5,35,0.8699999999999999
+LDA,EFA,6,35,0.9333333333333332
+LDA,EFA,7,35,0.8699999999999999
+LDA,EFA,8,35,0.9199999999999999
+LDA,EFA,9,35,0.8366666666666667
+LDA,EFA,10,35,0.9199999999999999
+LDA,EFA,11,35,0.8833333333333332
+LDA,EFA,12,35,0.8699999999999999
+LDA,EFA,13,35,0.8566666666666667
+LDA,EFA,14,35,0.9199999999999999
+LDA,EFA,15,35,0.85
+LDA,EFA,16,35,0.8833333333333332
+LDA,EFA,17,35,0.8699999999999999
+LDA,EFA,18,35,0.8699999999999999
+LDA,EFA,19,35,0.9
+LDA,EFA,20,35,0.8699999999999999
+LDA,EFA,21,35,0.8866666666666667
+LDA,EFA,22,35,0.9066666666666666
+LDA,EFA,23,35,0.8866666666666667
+LDA,EFA,24,35,0.9199999999999999
+LDA,MODWT,0,35,1.0
+LDA,MODWT,1,35,1.0
+LDA,MODWT,2,35,1.0
+LDA,MODWT,3,35,1.0
+LDA,MODWT,4,35,1.0
+LDA,MODWT,5,35,1.0
+LDA,MODWT,6,35,1.0
+LDA,MODWT,7,35,1.0
+LDA,MODWT,8,35,1.0
+LDA,MODWT,9,35,1.0
+LDA,MODWT,10,35,1.0
+LDA,MODWT,11,35,1.0
+LDA,MODWT,12,35,1.0
+LDA,MODWT,13,35,1.0
+LDA,MODWT,14,35,1.0
+LDA,MODWT,15,35,1.0
+LDA,MODWT,16,35,1.0
+LDA,MODWT,17,35,1.0
+LDA,MODWT,18,35,1.0
+LDA,MODWT,19,35,1.0
+LDA,MODWT,20,35,1.0
+LDA,MODWT,21,35,1.0
+LDA,MODWT,22,35,1.0
+LDA,MODWT,23,35,1.0
+LDA,MODWT,24,35,1.0
+LDA,MODWT + CEEMDAN,0,35,1.0
+LDA,MODWT + CEEMDAN,1,35,1.0
+LDA,MODWT + CEEMDAN,2,35,1.0
+LDA,MODWT + CEEMDAN,3,35,0.9666666666666668
+LDA,MODWT + CEEMDAN,4,35,1.0
+LDA,MODWT + CEEMDAN,5,35,1.0
+LDA,MODWT + CEEMDAN,6,35,1.0
+LDA,MODWT + CEEMDAN,7,35,1.0
+LDA,MODWT + CEEMDAN,8,35,1.0
+LDA,MODWT + CEEMDAN,9,35,1.0
+LDA,MODWT + CEEMDAN,10,35,1.0
+LDA,MODWT + CEEMDAN,11,35,1.0
+LDA,MODWT + CEEMDAN,12,35,1.0
+LDA,MODWT + CEEMDAN,13,35,1.0
+LDA,MODWT + CEEMDAN,14,35,1.0
+LDA,MODWT + CEEMDAN,15,35,1.0
+LDA,MODWT + CEEMDAN,16,35,1.0
+LDA,MODWT + CEEMDAN,17,35,0.9666666666666668
+LDA,MODWT + CEEMDAN,18,35,1.0
+LDA,MODWT + CEEMDAN,19,35,1.0
+LDA,MODWT + CEEMDAN,20,35,1.0
+LDA,MODWT + CEEMDAN,21,35,1.0
+LDA,MODWT + CEEMDAN,22,35,1.0
+LDA,MODWT + CEEMDAN,23,35,1.0
+LDA,MODWT + CEEMDAN,24,35,1.0
+LDA,ResNet-50 (RGB),0,35,1.0
+LDA,ResNet-50 (RGB),1,35,1.0
+LDA,ResNet-50 (RGB),2,35,1.0
+LDA,ResNet-50 (RGB),3,35,1.0
+LDA,ResNet-50 (RGB),4,35,1.0
+LDA,ResNet-50 (RGB),5,35,1.0
+LDA,ResNet-50 (RGB),6,35,1.0
+LDA,ResNet-50 (RGB),7,35,1.0
+LDA,ResNet-50 (RGB),8,35,1.0
+LDA,ResNet-50 (RGB),9,35,1.0
+LDA,ResNet-50 (RGB),10,35,1.0
+LDA,ResNet-50 (RGB),11,35,1.0
+LDA,ResNet-50 (RGB),12,35,1.0
+LDA,ResNet-50 (RGB),13,35,1.0
+LDA,ResNet-50 (RGB),14,35,1.0
+LDA,ResNet-50 (RGB),15,35,1.0
+LDA,ResNet-50 (RGB),16,35,1.0
+LDA,ResNet-50 (RGB),17,35,1.0
+LDA,ResNet-50 (RGB),18,35,1.0
+LDA,ResNet-50 (RGB),19,35,1.0
+LDA,ResNet-50 (RGB),20,35,1.0
+LDA,ResNet-50 (RGB),21,35,1.0
+LDA,ResNet-50 (RGB),22,35,1.0
+LDA,ResNet-50 (RGB),23,35,1.0
+LDA,ResNet-50 (RGB),24,35,1.0
+LDA,ResNet-50 (silhouette),0,35,0.9733333333333334
+LDA,ResNet-50 (silhouette),1,35,1.0
+LDA,ResNet-50 (silhouette),2,35,1.0
+LDA,ResNet-50 (silhouette),3,35,1.0
+LDA,ResNet-50 (silhouette),4,35,1.0
+LDA,ResNet-50 (silhouette),5,35,0.9733333333333334
+LDA,ResNet-50 (silhouette),6,35,1.0
+LDA,ResNet-50 (silhouette),7,35,1.0
+LDA,ResNet-50 (silhouette),8,35,1.0
+LDA,ResNet-50 (silhouette),9,35,1.0
+LDA,ResNet-50 (silhouette),10,35,1.0
+LDA,ResNet-50 (silhouette),11,35,1.0
+LDA,ResNet-50 (silhouette),12,35,1.0
+LDA,ResNet-50 (silhouette),13,35,1.0
+LDA,ResNet-50 (silhouette),14,35,0.9733333333333334
+LDA,ResNet-50 (silhouette),15,35,1.0
+LDA,ResNet-50 (silhouette),16,35,1.0
+LDA,ResNet-50 (silhouette),17,35,1.0
+LDA,ResNet-50 (silhouette),18,35,1.0
+LDA,ResNet-50 (silhouette),19,35,0.9733333333333334
+LDA,ResNet-50 (silhouette),20,35,1.0
+LDA,ResNet-50 (silhouette),21,35,1.0
+LDA,ResNet-50 (silhouette),22,35,1.0
+LDA,ResNet-50 (silhouette),23,35,1.0
+LDA,ResNet-50 (silhouette),24,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,0,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,1,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,2,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,3,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,4,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,5,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,6,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,7,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,8,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,9,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,10,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,11,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,12,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,13,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,14,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,15,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,16,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,17,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,18,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,19,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,20,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,21,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,22,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,23,35,1.0
+LDA,Shape + decomposition + DINOv2-B silhouette,24,35,1.0
+LDA,Shape indices,0,35,1.0
+LDA,Shape indices,1,35,0.9333333333333332
+LDA,Shape indices,2,35,1.0
+LDA,Shape indices,3,35,0.9166666666666667
+LDA,Shape indices,4,35,1.0
+LDA,Shape indices,5,35,1.0
+LDA,Shape indices,6,35,1.0
+LDA,Shape indices,7,35,1.0
+LDA,Shape indices,8,35,0.95
+LDA,Shape indices,9,35,1.0
+LDA,Shape indices,10,35,0.9166666666666667
+LDA,Shape indices,11,35,0.9666666666666668
+LDA,Shape indices,12,35,0.95
+LDA,Shape indices,13,35,0.9666666666666668
+LDA,Shape indices,14,35,1.0
+LDA,Shape indices,15,35,0.9166666666666667
+LDA,Shape indices,16,35,1.0
+LDA,Shape indices,17,35,0.9666666666666668
+LDA,Shape indices,18,35,1.0
+LDA,Shape indices,19,35,1.0
+LDA,Shape indices,20,35,0.95
+LDA,Shape indices,21,35,0.95
+LDA,Shape indices,22,35,0.9666666666666668
+LDA,Shape indices,23,35,1.0
+LDA,Shape indices,24,35,1.0
+Logistic regression,All shape,0,35,0.9666666666666668
+Logistic regression,All shape,1,35,0.9333333333333332
+Logistic regression,All shape,2,35,0.9333333333333332
+Logistic regression,All shape,3,35,0.9
+Logistic regression,All shape,4,35,0.9666666666666668
+Logistic regression,All shape,5,35,0.9666666666666668
+Logistic regression,All shape,6,35,0.9666666666666668
+Logistic regression,All shape,7,35,0.9199999999999999
+Logistic regression,All shape,8,35,0.9333333333333332
+Logistic regression,All shape,9,35,0.9199999999999999
+Logistic regression,All shape,10,35,0.9666666666666668
+Logistic regression,All shape,11,35,0.9333333333333332
+Logistic regression,All shape,12,35,0.9666666666666668
+Logistic regression,All shape,13,35,0.9066666666666666
+Logistic regression,All shape,14,35,0.9666666666666668
+Logistic regression,All shape,15,35,0.9333333333333332
+Logistic regression,All shape,16,35,0.9
+Logistic regression,All shape,17,35,0.9199999999999999
+Logistic regression,All shape,18,35,0.9333333333333332
+Logistic regression,All shape,19,35,0.9333333333333332
+Logistic regression,All shape,20,35,0.9
+Logistic regression,All shape,21,35,0.9333333333333332
+Logistic regression,All shape,22,35,0.8866666666666667
+Logistic regression,All shape,23,35,0.9333333333333332
+Logistic regression,All shape,24,35,0.9333333333333332
+Logistic regression,All shape + MODWT + CEEMDAN,0,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,1,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,2,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,3,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,4,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,5,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,6,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,7,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,8,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,9,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,10,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,11,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,12,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,13,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,14,35,1.0
+Logistic regression,All shape + MODWT + CEEMDAN,15,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,16,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,17,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,18,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,19,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,20,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,21,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,22,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,23,35,0.9666666666666668
+Logistic regression,All shape + MODWT + CEEMDAN,24,35,0.9666666666666668
+Logistic regression,All shape + texture,0,35,1.0
+Logistic regression,All shape + texture,1,35,0.9666666666666668
+Logistic regression,All shape + texture,2,35,1.0
+Logistic regression,All shape + texture,3,35,0.9333333333333332
+Logistic regression,All shape + texture,4,35,1.0
+Logistic regression,All shape + texture,5,35,1.0
+Logistic regression,All shape + texture,6,35,0.9666666666666668
+Logistic regression,All shape + texture,7,35,0.9533333333333334
+Logistic regression,All shape + texture,8,35,0.9666666666666668
+Logistic regression,All shape + texture,9,35,0.9533333333333334
+Logistic regression,All shape + texture,10,35,1.0
+Logistic regression,All shape + texture,11,35,0.9666666666666668
+Logistic regression,All shape + texture,12,35,1.0
+Logistic regression,All shape + texture,13,35,0.9666666666666668
+Logistic regression,All shape + texture,14,35,0.9666666666666668
+Logistic regression,All shape + texture,15,35,0.9666666666666668
+Logistic regression,All shape + texture,16,35,0.9333333333333332
+Logistic regression,All shape + texture,17,35,0.9400000000000001
+Logistic regression,All shape + texture,18,35,0.9666666666666668
+Logistic regression,All shape + texture,19,35,0.9666666666666668
+Logistic regression,All shape + texture,20,35,0.9666666666666668
+Logistic regression,All shape + texture,21,35,0.9666666666666668
+Logistic regression,All shape + texture,22,35,0.9333333333333332
+Logistic regression,All shape + texture,23,35,0.9666666666666668
+Logistic regression,All shape + texture,24,35,0.9666666666666668
+Logistic regression,CDFD,0,35,0.8866666666666667
+Logistic regression,CDFD,1,35,0.9199999999999999
+Logistic regression,CDFD,2,35,0.9
+Logistic regression,CDFD,3,35,0.8866666666666667
+Logistic regression,CDFD,4,35,0.8833333333333332
+Logistic regression,CDFD,5,35,0.9533333333333334
+Logistic regression,CDFD,6,35,0.8833333333333332
+Logistic regression,CDFD,7,35,0.9
+Logistic regression,CDFD,8,35,0.8699999999999999
+Logistic regression,CDFD,9,35,0.9199999999999999
+Logistic regression,CDFD,10,35,0.9666666666666668
+Logistic regression,CDFD,11,35,0.9333333333333332
+Logistic regression,CDFD,12,35,0.9666666666666668
+Logistic regression,CDFD,13,35,0.9199999999999999
+Logistic regression,CDFD,14,35,0.8666666666666668
+Logistic regression,CDFD,15,35,0.9666666666666668
+Logistic regression,CDFD,16,35,0.8533333333333333
+Logistic regression,CDFD,17,35,0.9400000000000001
+Logistic regression,CDFD,18,35,0.8866666666666667
+Logistic regression,CDFD,19,35,0.9199999999999999
+Logistic regression,CDFD,20,35,0.8866666666666667
+Logistic regression,CDFD,21,35,0.8866666666666667
+Logistic regression,CDFD,22,35,0.8366666666666667
+Logistic regression,CDFD,23,35,0.9199999999999999
+Logistic regression,CDFD,24,35,0.9
+Logistic regression,CEEMDAN,0,35,0.7866666666666667
+Logistic regression,CEEMDAN,1,35,0.9033333333333333
+Logistic regression,CEEMDAN,2,35,0.9033333333333333
+Logistic regression,CEEMDAN,3,35,0.8200000000000001
+Logistic regression,CEEMDAN,4,35,0.8533333333333333
+Logistic regression,CEEMDAN,5,35,0.9033333333333333
+Logistic regression,CEEMDAN,6,35,0.8566666666666667
+Logistic regression,CEEMDAN,7,35,0.8300000000000001
+Logistic regression,CEEMDAN,8,35,0.8200000000000001
+Logistic regression,CEEMDAN,9,35,0.8200000000000001
+Logistic regression,CEEMDAN,10,35,0.8400000000000001
+Logistic regression,CEEMDAN,11,35,0.82
+Logistic regression,CEEMDAN,12,35,0.8700000000000001
+Logistic regression,CEEMDAN,13,35,0.8533333333333333
+Logistic regression,CEEMDAN,14,35,0.82
+Logistic regression,CEEMDAN,15,35,0.9033333333333333
+Logistic regression,CEEMDAN,16,35,0.8200000000000001
+Logistic regression,CEEMDAN,17,35,0.7700000000000001
+Logistic regression,CEEMDAN,18,35,0.8533333333333333
+Logistic regression,CEEMDAN,19,35,0.8533333333333333
+Logistic regression,CEEMDAN,20,35,0.8533333333333333
+Logistic regression,CEEMDAN,21,35,0.8400000000000001
+Logistic regression,CEEMDAN,22,35,0.8533333333333333
+Logistic regression,CEEMDAN,23,35,0.9033333333333333
+Logistic regression,CEEMDAN,24,35,0.7700000000000001
+Logistic regression,ConvNeXt-T (RGB),0,35,1.0
+Logistic regression,ConvNeXt-T (RGB),1,35,1.0
+Logistic regression,ConvNeXt-T (RGB),2,35,1.0
+Logistic regression,ConvNeXt-T (RGB),3,35,1.0
+Logistic regression,ConvNeXt-T (RGB),4,35,1.0
+Logistic regression,ConvNeXt-T (RGB),5,35,1.0
+Logistic regression,ConvNeXt-T (RGB),6,35,1.0
+Logistic regression,ConvNeXt-T (RGB),7,35,1.0
+Logistic regression,ConvNeXt-T (RGB),8,35,1.0
+Logistic regression,ConvNeXt-T (RGB),9,35,1.0
+Logistic regression,ConvNeXt-T (RGB),10,35,1.0
+Logistic regression,ConvNeXt-T (RGB),11,35,1.0
+Logistic regression,ConvNeXt-T (RGB),12,35,1.0
+Logistic regression,ConvNeXt-T (RGB),13,35,1.0
+Logistic regression,ConvNeXt-T (RGB),14,35,1.0
+Logistic regression,ConvNeXt-T (RGB),15,35,1.0
+Logistic regression,ConvNeXt-T (RGB),16,35,1.0
+Logistic regression,ConvNeXt-T (RGB),17,35,1.0
+Logistic regression,ConvNeXt-T (RGB),18,35,1.0
+Logistic regression,ConvNeXt-T (RGB),19,35,1.0
+Logistic regression,ConvNeXt-T (RGB),20,35,1.0
+Logistic regression,ConvNeXt-T (RGB),21,35,1.0
+Logistic regression,ConvNeXt-T (RGB),22,35,1.0
+Logistic regression,ConvNeXt-T (RGB),23,35,1.0
+Logistic regression,ConvNeXt-T (RGB),24,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),0,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),1,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),2,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),3,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),4,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),5,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),6,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),7,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),8,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),9,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),10,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),11,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),12,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),13,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),14,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),15,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),16,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),17,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),18,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),19,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),20,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),21,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),22,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),23,35,1.0
+Logistic regression,ConvNeXt-T (silhouette),24,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),0,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),1,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),2,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),3,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),4,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),5,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),6,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),7,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),8,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),9,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),10,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),11,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),12,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),13,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),14,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),15,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),16,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),17,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),18,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),19,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),20,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),21,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),22,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),23,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (RGB),24,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),0,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),1,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),2,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),3,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),4,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),5,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),6,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),7,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),8,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),9,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),10,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),11,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),12,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),13,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),14,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),15,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),16,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),17,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),18,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),19,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),20,35,1.0
+Logistic regression,DINOv2 ViT-B/14 (silhouette),21,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),22,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),23,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-B/14 (silhouette),24,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (RGB),0,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),1,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),2,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),3,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),4,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),5,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),6,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),7,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),8,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),9,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),10,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),11,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),12,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),13,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),14,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),15,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),16,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),17,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),18,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),19,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),20,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),21,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),22,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),23,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (RGB),24,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),0,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),1,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),2,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),3,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),4,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),5,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (silhouette),6,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),7,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (silhouette),8,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),9,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (silhouette),10,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),11,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (silhouette),12,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),13,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),14,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),15,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),16,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),17,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),18,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),19,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),20,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),21,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),22,35,0.9666666666666668
+Logistic regression,DINOv2 ViT-S/14 (silhouette),23,35,1.0
+Logistic regression,DINOv2 ViT-S/14 (silhouette),24,35,0.9666666666666668
+Logistic regression,EFA,0,35,0.8699999999999999
+Logistic regression,EFA,1,35,0.9333333333333332
+Logistic regression,EFA,2,35,0.85
+Logistic regression,EFA,3,35,0.9
+Logistic regression,EFA,4,35,0.8833333333333332
+Logistic regression,EFA,5,35,0.9333333333333332
+Logistic regression,EFA,6,35,0.8699999999999999
+Logistic regression,EFA,7,35,0.8866666666666667
+Logistic regression,EFA,8,35,0.9199999999999999
+Logistic regression,EFA,9,35,0.8233333333333335
+Logistic regression,EFA,10,35,0.9333333333333332
+Logistic regression,EFA,11,35,0.85
+Logistic regression,EFA,12,35,0.9066666666666666
+Logistic regression,EFA,13,35,0.8733333333333334
+Logistic regression,EFA,14,35,0.8099999999999999
+Logistic regression,EFA,15,35,0.8366666666666667
+Logistic regression,EFA,16,35,0.86
+Logistic regression,EFA,17,35,0.8366666666666667
+Logistic regression,EFA,18,35,0.8366666666666667
+Logistic regression,EFA,19,35,0.9
+Logistic regression,EFA,20,35,0.8733333333333334
+Logistic regression,EFA,21,35,0.8733333333333334
+Logistic regression,EFA,22,35,0.8666666666666668
+Logistic regression,EFA,23,35,0.8366666666666667
+Logistic regression,EFA,24,35,0.8366666666666667
+Logistic regression,MODWT,0,35,1.0
+Logistic regression,MODWT,1,35,1.0
+Logistic regression,MODWT,2,35,1.0
+Logistic regression,MODWT,3,35,0.9333333333333332
+Logistic regression,MODWT,4,35,0.9666666666666668
+Logistic regression,MODWT,5,35,0.9666666666666668
+Logistic regression,MODWT,6,35,1.0
+Logistic regression,MODWT,7,35,0.9666666666666668
+Logistic regression,MODWT,8,35,1.0
+Logistic regression,MODWT,9,35,0.9666666666666668
+Logistic regression,MODWT,10,35,0.9666666666666668
+Logistic regression,MODWT,11,35,0.9666666666666668
+Logistic regression,MODWT,12,35,0.9666666666666668
+Logistic regression,MODWT,13,35,1.0
+Logistic regression,MODWT,14,35,0.9666666666666668
+Logistic regression,MODWT,15,35,1.0
+Logistic regression,MODWT,16,35,0.9666666666666668
+Logistic regression,MODWT,17,35,1.0
+Logistic regression,MODWT,18,35,0.9666666666666668
+Logistic regression,MODWT,19,35,1.0
+Logistic regression,MODWT,20,35,1.0
+Logistic regression,MODWT,21,35,1.0
+Logistic regression,MODWT,22,35,0.9666666666666668
+Logistic regression,MODWT,23,35,1.0
+Logistic regression,MODWT,24,35,1.0
+Logistic regression,MODWT + CEEMDAN,0,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,1,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,2,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,3,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,4,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,5,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,6,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,7,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,8,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,9,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,10,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,11,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,12,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,13,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,14,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,15,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,16,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,17,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,18,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,19,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,20,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,21,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,22,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,23,35,0.9666666666666668
+Logistic regression,MODWT + CEEMDAN,24,35,0.9666666666666668
+Logistic regression,ResNet-50 (RGB),0,35,1.0
+Logistic regression,ResNet-50 (RGB),1,35,1.0
+Logistic regression,ResNet-50 (RGB),2,35,1.0
+Logistic regression,ResNet-50 (RGB),3,35,1.0
+Logistic regression,ResNet-50 (RGB),4,35,1.0
+Logistic regression,ResNet-50 (RGB),5,35,1.0
+Logistic regression,ResNet-50 (RGB),6,35,1.0
+Logistic regression,ResNet-50 (RGB),7,35,0.9866666666666667
+Logistic regression,ResNet-50 (RGB),8,35,0.9866666666666667
+Logistic regression,ResNet-50 (RGB),9,35,1.0
+Logistic regression,ResNet-50 (RGB),10,35,1.0
+Logistic regression,ResNet-50 (RGB),11,35,1.0
+Logistic regression,ResNet-50 (RGB),12,35,1.0
+Logistic regression,ResNet-50 (RGB),13,35,1.0
+Logistic regression,ResNet-50 (RGB),14,35,1.0
+Logistic regression,ResNet-50 (RGB),15,35,1.0
+Logistic regression,ResNet-50 (RGB),16,35,1.0
+Logistic regression,ResNet-50 (RGB),17,35,1.0
+Logistic regression,ResNet-50 (RGB),18,35,1.0
+Logistic regression,ResNet-50 (RGB),19,35,1.0
+Logistic regression,ResNet-50 (RGB),20,35,1.0
+Logistic regression,ResNet-50 (RGB),21,35,1.0
+Logistic regression,ResNet-50 (RGB),22,35,1.0
+Logistic regression,ResNet-50 (RGB),23,35,1.0
+Logistic regression,ResNet-50 (RGB),24,35,1.0
+Logistic regression,ResNet-50 (silhouette),0,35,0.9733333333333334
+Logistic regression,ResNet-50 (silhouette),1,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),2,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),3,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),4,35,1.0
+Logistic regression,ResNet-50 (silhouette),5,35,0.96
+Logistic regression,ResNet-50 (silhouette),6,35,1.0
+Logistic regression,ResNet-50 (silhouette),7,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),8,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),9,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),10,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),11,35,0.9199999999999999
+Logistic regression,ResNet-50 (silhouette),12,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),13,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),14,35,0.96
+Logistic regression,ResNet-50 (silhouette),15,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),16,35,1.0
+Logistic regression,ResNet-50 (silhouette),17,35,0.9533333333333334
+Logistic regression,ResNet-50 (silhouette),18,35,1.0
+Logistic regression,ResNet-50 (silhouette),19,35,0.9233333333333335
+Logistic regression,ResNet-50 (silhouette),20,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),21,35,0.9866666666666667
+Logistic regression,ResNet-50 (silhouette),22,35,0.9533333333333334
+Logistic regression,ResNet-50 (silhouette),23,35,0.9366666666666668
+Logistic regression,ResNet-50 (silhouette),24,35,0.9733333333333334
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,0,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,1,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,2,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,3,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,4,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,5,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,6,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,7,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,8,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,9,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,10,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,11,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,12,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,13,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,14,35,1.0
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,15,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,16,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,17,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,18,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,19,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,20,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,21,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,22,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,23,35,0.9666666666666668
+Logistic regression,Shape + decomposition + DINOv2-B silhouette,24,35,0.9666666666666668
+Logistic regression,Shape indices,0,35,0.9333333333333332
+Logistic regression,Shape indices,1,35,0.9333333333333332
+Logistic regression,Shape indices,2,35,0.9333333333333332
+Logistic regression,Shape indices,3,35,0.9333333333333332
+Logistic regression,Shape indices,4,35,0.9333333333333332
+Logistic regression,Shape indices,5,35,0.9666666666666668
+Logistic regression,Shape indices,6,35,0.9333333333333332
+Logistic regression,Shape indices,7,35,0.9333333333333332
+Logistic regression,Shape indices,8,35,0.9333333333333332
+Logistic regression,Shape indices,9,35,0.9333333333333332
+Logistic regression,Shape indices,10,35,0.9
+Logistic regression,Shape indices,11,35,0.9333333333333332
+Logistic regression,Shape indices,12,35,0.9666666666666668
+Logistic regression,Shape indices,13,35,0.9333333333333332
+Logistic regression,Shape indices,14,35,0.9666666666666668
+Logistic regression,Shape indices,15,35,0.8666666666666668
+Logistic regression,Shape indices,16,35,0.9666666666666668
+Logistic regression,Shape indices,17,35,0.9
+Logistic regression,Shape indices,18,35,0.9333333333333332
+Logistic regression,Shape indices,19,35,0.9333333333333332
+Logistic regression,Shape indices,20,35,0.9333333333333332
+Logistic regression,Shape indices,21,35,0.9333333333333332
+Logistic regression,Shape indices,22,35,0.9666666666666668
+Logistic regression,Shape indices,23,35,0.9333333333333332
+Logistic regression,Shape indices,24,35,0.9666666666666668
+Random forest,All shape,0,35,0.9666666666666668
+Random forest,All shape,1,35,0.9666666666666668
+Random forest,All shape,2,35,0.9666666666666668
+Random forest,All shape,3,35,0.9333333333333332
+Random forest,All shape,4,35,0.9666666666666668
+Random forest,All shape,5,35,0.9666666666666668
+Random forest,All shape,6,35,0.9666666666666668
+Random forest,All shape,7,35,0.9666666666666668
+Random forest,All shape,8,35,0.9666666666666668
+Random forest,All shape,9,35,0.9666666666666668
+Random forest,All shape,10,35,0.9666666666666668
+Random forest,All shape,11,35,0.9666666666666668
+Random forest,All shape,12,35,0.9666666666666668
+Random forest,All shape,13,35,0.9666666666666668
+Random forest,All shape,14,35,0.9666666666666668
+Random forest,All shape,15,35,0.9533333333333334
+Random forest,All shape,16,35,0.9333333333333332
+Random forest,All shape,17,35,0.9666666666666668
+Random forest,All shape,18,35,0.9666666666666668
+Random forest,All shape,19,35,0.9666666666666668
+Random forest,All shape,20,35,0.9666666666666668
+Random forest,All shape,21,35,0.9666666666666668
+Random forest,All shape,22,35,0.9333333333333332
+Random forest,All shape,23,35,0.9666666666666668
+Random forest,All shape,24,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,0,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,1,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,2,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,3,35,0.9333333333333332
+Random forest,All shape + MODWT + CEEMDAN,4,35,1.0
+Random forest,All shape + MODWT + CEEMDAN,5,35,1.0
+Random forest,All shape + MODWT + CEEMDAN,6,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,7,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,8,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,9,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,10,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,11,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,12,35,1.0
+Random forest,All shape + MODWT + CEEMDAN,13,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,14,35,1.0
+Random forest,All shape + MODWT + CEEMDAN,15,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,16,35,0.9333333333333332
+Random forest,All shape + MODWT + CEEMDAN,17,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,18,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,19,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,20,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,21,35,1.0
+Random forest,All shape + MODWT + CEEMDAN,22,35,0.9333333333333332
+Random forest,All shape + MODWT + CEEMDAN,23,35,0.9666666666666668
+Random forest,All shape + MODWT + CEEMDAN,24,35,1.0
+Random forest,All shape + texture,0,35,0.9666666666666668
+Random forest,All shape + texture,1,35,0.9666666666666668
+Random forest,All shape + texture,2,35,0.9666666666666668
+Random forest,All shape + texture,3,35,0.9333333333333332
+Random forest,All shape + texture,4,35,0.9666666666666668
+Random forest,All shape + texture,5,35,0.9666666666666668
+Random forest,All shape + texture,6,35,0.9666666666666668
+Random forest,All shape + texture,7,35,0.9666666666666668
+Random forest,All shape + texture,8,35,0.9533333333333334
+Random forest,All shape + texture,9,35,0.9666666666666668
+Random forest,All shape + texture,10,35,0.9666666666666668
+Random forest,All shape + texture,11,35,0.9666666666666668
+Random forest,All shape + texture,12,35,0.9666666666666668
+Random forest,All shape + texture,13,35,0.9666666666666668
+Random forest,All shape + texture,14,35,0.9666666666666668
+Random forest,All shape + texture,15,35,0.9533333333333334
+Random forest,All shape + texture,16,35,0.9333333333333332
+Random forest,All shape + texture,17,35,0.9666666666666668
+Random forest,All shape + texture,18,35,0.9666666666666668
+Random forest,All shape + texture,19,35,0.9666666666666668
+Random forest,All shape + texture,20,35,0.9666666666666668
+Random forest,All shape + texture,21,35,0.9666666666666668
+Random forest,All shape + texture,22,35,0.9333333333333332
+Random forest,All shape + texture,23,35,0.9666666666666668
+Random forest,All shape + texture,24,35,0.9666666666666668
+Random forest,CDFD,0,35,0.9333333333333332
+Random forest,CDFD,1,35,0.9666666666666668
+Random forest,CDFD,2,35,0.9333333333333332
+Random forest,CDFD,3,35,0.9
+Random forest,CDFD,4,35,0.9666666666666668
+Random forest,CDFD,5,35,0.9666666666666668
+Random forest,CDFD,6,35,0.9333333333333332
+Random forest,CDFD,7,35,0.9333333333333332
+Random forest,CDFD,8,35,0.9333333333333332
+Random forest,CDFD,9,35,0.9333333333333332
+Random forest,CDFD,10,35,0.9333333333333332
+Random forest,CDFD,11,35,0.9333333333333332
+Random forest,CDFD,12,35,0.9333333333333332
+Random forest,CDFD,13,35,0.9333333333333332
+Random forest,CDFD,14,35,0.9333333333333332
+Random forest,CDFD,15,35,0.9333333333333332
+Random forest,CDFD,16,35,0.9
+Random forest,CDFD,17,35,0.9333333333333332
+Random forest,CDFD,18,35,0.9333333333333332
+Random forest,CDFD,19,35,0.9333333333333332
+Random forest,CDFD,20,35,0.9333333333333332
+Random forest,CDFD,21,35,0.9333333333333332
+Random forest,CDFD,22,35,0.9
+Random forest,CDFD,23,35,0.9333333333333332
+Random forest,CDFD,24,35,0.9333333333333332
+Random forest,CEEMDAN,0,35,0.8033333333333333
+Random forest,CEEMDAN,1,35,0.8666666666666668
+Random forest,CEEMDAN,2,35,0.8033333333333333
+Random forest,CEEMDAN,3,35,0.8033333333333333
+Random forest,CEEMDAN,4,35,0.8033333333333333
+Random forest,CEEMDAN,5,35,0.8033333333333333
+Random forest,CEEMDAN,6,35,0.8533333333333333
+Random forest,CEEMDAN,7,35,0.8266666666666668
+Random forest,CEEMDAN,8,35,0.8033333333333333
+Random forest,CEEMDAN,9,35,0.8033333333333333
+Random forest,CEEMDAN,10,35,0.79
+Random forest,CEEMDAN,11,35,0.79
+Random forest,CEEMDAN,12,35,0.8033333333333333
+Random forest,CEEMDAN,13,35,0.8033333333333333
+Random forest,CEEMDAN,14,35,0.7766666666666667
+Random forest,CEEMDAN,15,35,0.79
+Random forest,CEEMDAN,16,35,0.8033333333333333
+Random forest,CEEMDAN,17,35,0.8033333333333333
+Random forest,CEEMDAN,18,35,0.7766666666666667
+Random forest,CEEMDAN,19,35,0.79
+Random forest,CEEMDAN,20,35,0.79
+Random forest,CEEMDAN,21,35,0.8033333333333333
+Random forest,CEEMDAN,22,35,0.8033333333333333
+Random forest,CEEMDAN,23,35,0.8400000000000001
+Random forest,CEEMDAN,24,35,0.8033333333333333
+Random forest,ConvNeXt-T (RGB),0,35,1.0
+Random forest,ConvNeXt-T (RGB),1,35,1.0
+Random forest,ConvNeXt-T (RGB),2,35,1.0
+Random forest,ConvNeXt-T (RGB),3,35,1.0
+Random forest,ConvNeXt-T (RGB),4,35,1.0
+Random forest,ConvNeXt-T (RGB),5,35,1.0
+Random forest,ConvNeXt-T (RGB),6,35,1.0
+Random forest,ConvNeXt-T (RGB),7,35,1.0
+Random forest,ConvNeXt-T (RGB),8,35,1.0
+Random forest,ConvNeXt-T (RGB),9,35,1.0
+Random forest,ConvNeXt-T (RGB),10,35,1.0
+Random forest,ConvNeXt-T (RGB),11,35,1.0
+Random forest,ConvNeXt-T (RGB),12,35,1.0
+Random forest,ConvNeXt-T (RGB),13,35,1.0
+Random forest,ConvNeXt-T (RGB),14,35,1.0
+Random forest,ConvNeXt-T (RGB),15,35,1.0
+Random forest,ConvNeXt-T (RGB),16,35,1.0
+Random forest,ConvNeXt-T (RGB),17,35,1.0
+Random forest,ConvNeXt-T (RGB),18,35,1.0
+Random forest,ConvNeXt-T (RGB),19,35,1.0
+Random forest,ConvNeXt-T (RGB),20,35,1.0
+Random forest,ConvNeXt-T (RGB),21,35,1.0
+Random forest,ConvNeXt-T (RGB),22,35,1.0
+Random forest,ConvNeXt-T (RGB),23,35,1.0
+Random forest,ConvNeXt-T (RGB),24,35,1.0
+Random forest,ConvNeXt-T (silhouette),0,35,1.0
+Random forest,ConvNeXt-T (silhouette),1,35,1.0
+Random forest,ConvNeXt-T (silhouette),2,35,1.0
+Random forest,ConvNeXt-T (silhouette),3,35,0.9666666666666668
+Random forest,ConvNeXt-T (silhouette),4,35,1.0
+Random forest,ConvNeXt-T (silhouette),5,35,1.0
+Random forest,ConvNeXt-T (silhouette),6,35,1.0
+Random forest,ConvNeXt-T (silhouette),7,35,1.0
+Random forest,ConvNeXt-T (silhouette),8,35,1.0
+Random forest,ConvNeXt-T (silhouette),9,35,1.0
+Random forest,ConvNeXt-T (silhouette),10,35,1.0
+Random forest,ConvNeXt-T (silhouette),11,35,1.0
+Random forest,ConvNeXt-T (silhouette),12,35,1.0
+Random forest,ConvNeXt-T (silhouette),13,35,1.0
+Random forest,ConvNeXt-T (silhouette),14,35,1.0
+Random forest,ConvNeXt-T (silhouette),15,35,1.0
+Random forest,ConvNeXt-T (silhouette),16,35,1.0
+Random forest,ConvNeXt-T (silhouette),17,35,1.0
+Random forest,ConvNeXt-T (silhouette),18,35,1.0
+Random forest,ConvNeXt-T (silhouette),19,35,1.0
+Random forest,ConvNeXt-T (silhouette),20,35,1.0
+Random forest,ConvNeXt-T (silhouette),21,35,1.0
+Random forest,ConvNeXt-T (silhouette),22,35,1.0
+Random forest,ConvNeXt-T (silhouette),23,35,1.0
+Random forest,ConvNeXt-T (silhouette),24,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),0,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),1,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),2,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),3,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),4,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),5,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),6,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),7,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),8,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),9,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),10,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),11,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),12,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),13,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),14,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),15,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),16,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),17,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),18,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),19,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),20,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),21,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),22,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),23,35,1.0
+Random forest,DINOv2 ViT-B/14 (RGB),24,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),0,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),1,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),2,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),3,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),4,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),5,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),6,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),7,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),8,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),9,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),10,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),11,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),12,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),13,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),14,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),15,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),16,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),17,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),18,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),19,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),20,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),21,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),22,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),23,35,1.0
+Random forest,DINOv2 ViT-B/14 (silhouette),24,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),0,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),1,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),2,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),3,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),4,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),5,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),6,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),7,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),8,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),9,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),10,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),11,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),12,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),13,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),14,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),15,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),16,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),17,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),18,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),19,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),20,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),21,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),22,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),23,35,1.0
+Random forest,DINOv2 ViT-S/14 (RGB),24,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),0,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),1,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),2,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),3,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),4,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),5,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),6,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),7,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),8,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),9,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),10,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),11,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),12,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),13,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),14,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),15,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),16,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),17,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),18,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),19,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),20,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),21,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),22,35,1.0
+Random forest,DINOv2 ViT-S/14 (silhouette),23,35,0.9666666666666668
+Random forest,DINOv2 ViT-S/14 (silhouette),24,35,1.0
+Random forest,EFA,0,35,0.9199999999999999
+Random forest,EFA,1,35,0.9666666666666668
+Random forest,EFA,2,35,0.9333333333333332
+Random forest,EFA,3,35,0.9
+Random forest,EFA,4,35,0.9333333333333332
+Random forest,EFA,5,35,1.0
+Random forest,EFA,6,35,0.8833333333333332
+Random forest,EFA,7,35,0.9
+Random forest,EFA,8,35,0.9333333333333332
+Random forest,EFA,9,35,0.9333333333333332
+Random forest,EFA,10,35,0.9666666666666668
+Random forest,EFA,11,35,0.9333333333333332
+Random forest,EFA,12,35,0.9666666666666668
+Random forest,EFA,13,35,0.9333333333333332
+Random forest,EFA,14,35,0.9333333333333332
+Random forest,EFA,15,35,0.9333333333333332
+Random forest,EFA,16,35,0.85
+Random forest,EFA,17,35,0.9
+Random forest,EFA,18,35,0.9
+Random forest,EFA,19,35,0.9666666666666668
+Random forest,EFA,20,35,0.9333333333333332
+Random forest,EFA,21,35,0.9333333333333332
+Random forest,EFA,22,35,0.9
+Random forest,EFA,23,35,0.9333333333333332
+Random forest,EFA,24,35,0.9666666666666668
+Random forest,MODWT,0,35,1.0
+Random forest,MODWT,1,35,1.0
+Random forest,MODWT,2,35,1.0
+Random forest,MODWT,3,35,1.0
+Random forest,MODWT,4,35,1.0
+Random forest,MODWT,5,35,1.0
+Random forest,MODWT,6,35,1.0
+Random forest,MODWT,7,35,1.0
+Random forest,MODWT,8,35,1.0
+Random forest,MODWT,9,35,1.0
+Random forest,MODWT,10,35,1.0
+Random forest,MODWT,11,35,1.0
+Random forest,MODWT,12,35,1.0
+Random forest,MODWT,13,35,1.0
+Random forest,MODWT,14,35,1.0
+Random forest,MODWT,15,35,1.0
+Random forest,MODWT,16,35,1.0
+Random forest,MODWT,17,35,1.0
+Random forest,MODWT,18,35,1.0
+Random forest,MODWT,19,35,1.0
+Random forest,MODWT,20,35,1.0
+Random forest,MODWT,21,35,1.0
+Random forest,MODWT,22,35,1.0
+Random forest,MODWT,23,35,1.0
+Random forest,MODWT,24,35,1.0
+Random forest,MODWT + CEEMDAN,0,35,1.0
+Random forest,MODWT + CEEMDAN,1,35,1.0
+Random forest,MODWT + CEEMDAN,2,35,1.0
+Random forest,MODWT + CEEMDAN,3,35,0.9666666666666668
+Random forest,MODWT + CEEMDAN,4,35,1.0
+Random forest,MODWT + CEEMDAN,5,35,1.0
+Random forest,MODWT + CEEMDAN,6,35,1.0
+Random forest,MODWT + CEEMDAN,7,35,1.0
+Random forest,MODWT + CEEMDAN,8,35,1.0
+Random forest,MODWT + CEEMDAN,9,35,1.0
+Random forest,MODWT + CEEMDAN,10,35,1.0
+Random forest,MODWT + CEEMDAN,11,35,1.0
+Random forest,MODWT + CEEMDAN,12,35,1.0
+Random forest,MODWT + CEEMDAN,13,35,1.0
+Random forest,MODWT + CEEMDAN,14,35,1.0
+Random forest,MODWT + CEEMDAN,15,35,1.0
+Random forest,MODWT + CEEMDAN,16,35,1.0
+Random forest,MODWT + CEEMDAN,17,35,0.9666666666666668
+Random forest,MODWT + CEEMDAN,18,35,1.0
+Random forest,MODWT + CEEMDAN,19,35,1.0
+Random forest,MODWT + CEEMDAN,20,35,1.0
+Random forest,MODWT + CEEMDAN,21,35,1.0
+Random forest,MODWT + CEEMDAN,22,35,1.0
+Random forest,MODWT + CEEMDAN,23,35,1.0
+Random forest,MODWT + CEEMDAN,24,35,1.0
+Random forest,ResNet-50 (RGB),0,35,1.0
+Random forest,ResNet-50 (RGB),1,35,1.0
+Random forest,ResNet-50 (RGB),2,35,1.0
+Random forest,ResNet-50 (RGB),3,35,1.0
+Random forest,ResNet-50 (RGB),4,35,1.0
+Random forest,ResNet-50 (RGB),5,35,1.0
+Random forest,ResNet-50 (RGB),6,35,1.0
+Random forest,ResNet-50 (RGB),7,35,1.0
+Random forest,ResNet-50 (RGB),8,35,1.0
+Random forest,ResNet-50 (RGB),9,35,1.0
+Random forest,ResNet-50 (RGB),10,35,1.0
+Random forest,ResNet-50 (RGB),11,35,1.0
+Random forest,ResNet-50 (RGB),12,35,1.0
+Random forest,ResNet-50 (RGB),13,35,1.0
+Random forest,ResNet-50 (RGB),14,35,1.0
+Random forest,ResNet-50 (RGB),15,35,1.0
+Random forest,ResNet-50 (RGB),16,35,1.0
+Random forest,ResNet-50 (RGB),17,35,1.0
+Random forest,ResNet-50 (RGB),18,35,1.0
+Random forest,ResNet-50 (RGB),19,35,1.0
+Random forest,ResNet-50 (RGB),20,35,1.0
+Random forest,ResNet-50 (RGB),21,35,1.0
+Random forest,ResNet-50 (RGB),22,35,1.0
+Random forest,ResNet-50 (RGB),23,35,1.0
+Random forest,ResNet-50 (RGB),24,35,1.0
+Random forest,ResNet-50 (silhouette),0,35,1.0
+Random forest,ResNet-50 (silhouette),1,35,1.0
+Random forest,ResNet-50 (silhouette),2,35,1.0
+Random forest,ResNet-50 (silhouette),3,35,1.0
+Random forest,ResNet-50 (silhouette),4,35,1.0
+Random forest,ResNet-50 (silhouette),5,35,1.0
+Random forest,ResNet-50 (silhouette),6,35,1.0
+Random forest,ResNet-50 (silhouette),7,35,0.9866666666666667
+Random forest,ResNet-50 (silhouette),8,35,1.0
+Random forest,ResNet-50 (silhouette),9,35,0.9866666666666667
+Random forest,ResNet-50 (silhouette),10,35,1.0
+Random forest,ResNet-50 (silhouette),11,35,0.9666666666666668
+Random forest,ResNet-50 (silhouette),12,35,0.9866666666666667
+Random forest,ResNet-50 (silhouette),13,35,1.0
+Random forest,ResNet-50 (silhouette),14,35,0.9866666666666667
+Random forest,ResNet-50 (silhouette),15,35,1.0
+Random forest,ResNet-50 (silhouette),16,35,0.9533333333333334
+Random forest,ResNet-50 (silhouette),17,35,1.0
+Random forest,ResNet-50 (silhouette),18,35,1.0
+Random forest,ResNet-50 (silhouette),19,35,1.0
+Random forest,ResNet-50 (silhouette),20,35,1.0
+Random forest,ResNet-50 (silhouette),21,35,1.0
+Random forest,ResNet-50 (silhouette),22,35,0.9666666666666668
+Random forest,ResNet-50 (silhouette),23,35,0.9866666666666667
+Random forest,ResNet-50 (silhouette),24,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,0,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,1,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,2,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,3,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,4,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,5,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,6,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,7,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,8,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,9,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,10,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,11,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,12,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,13,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,14,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,15,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,16,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,17,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,18,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,19,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,20,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,21,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,22,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,23,35,1.0
+Random forest,Shape + decomposition + DINOv2-B silhouette,24,35,1.0
+Random forest,Shape indices,0,35,0.9666666666666668
+Random forest,Shape indices,1,35,0.9333333333333333
+Random forest,Shape indices,2,35,0.9666666666666668
+Random forest,Shape indices,3,35,0.9333333333333332
+Random forest,Shape indices,4,35,0.9333333333333333
+Random forest,Shape indices,5,35,0.9333333333333333
+Random forest,Shape indices,6,35,0.9333333333333333
+Random forest,Shape indices,7,35,0.9666666666666668
+Random forest,Shape indices,8,35,0.9200000000000002
+Random forest,Shape indices,9,35,0.8866666666666667
+Random forest,Shape indices,10,35,0.9666666666666668
+Random forest,Shape indices,11,35,0.9200000000000002
+Random forest,Shape indices,12,35,0.9333333333333333
+Random forest,Shape indices,13,35,0.9200000000000002
+Random forest,Shape indices,14,35,0.9333333333333333
+Random forest,Shape indices,15,35,0.9066666666666666
+Random forest,Shape indices,16,35,0.9666666666666668
+Random forest,Shape indices,17,35,0.9666666666666668
+Random forest,Shape indices,18,35,0.9333333333333333
+Random forest,Shape indices,19,35,0.9666666666666668
+Random forest,Shape indices,20,35,0.9666666666666668
+Random forest,Shape indices,21,35,0.9666666666666668
+Random forest,Shape indices,22,35,0.9666666666666668
+Random forest,Shape indices,23,35,0.9666666666666668
+Random forest,Shape indices,24,35,0.9533333333333334
+k-NN,All shape,0,35,0.8400000000000001
+k-NN,All shape,1,35,0.8866666666666667
+k-NN,All shape,2,35,0.82
+k-NN,All shape,3,35,0.9199999999999999
+k-NN,All shape,4,35,0.8400000000000001
+k-NN,All shape,5,35,0.8233333333333335
+k-NN,All shape,6,35,0.8866666666666667
+k-NN,All shape,7,35,0.7933333333333333
+k-NN,All shape,8,35,0.86
+k-NN,All shape,9,35,0.8466666666666667
+k-NN,All shape,10,35,0.86
+k-NN,All shape,11,35,0.8533333333333333
+k-NN,All shape,12,35,0.8866666666666667
+k-NN,All shape,13,35,0.86
+k-NN,All shape,14,35,0.8866666666666667
+k-NN,All shape,15,35,0.86
+k-NN,All shape,16,35,0.8366666666666667
+k-NN,All shape,17,35,0.8400000000000001
+k-NN,All shape,18,35,0.8400000000000001
+k-NN,All shape,19,35,0.8733333333333334
+k-NN,All shape,20,35,0.8233333333333335
+k-NN,All shape,21,35,0.8400000000000001
+k-NN,All shape,22,35,0.8400000000000001
+k-NN,All shape,23,35,0.8666666666666668
+k-NN,All shape,24,35,0.86
+k-NN,All shape + MODWT + CEEMDAN,0,35,0.8933333333333333
+k-NN,All shape + MODWT + CEEMDAN,1,35,0.9400000000000001
+k-NN,All shape + MODWT + CEEMDAN,2,35,0.8866666666666667
+k-NN,All shape + MODWT + CEEMDAN,3,35,0.9266666666666667
+k-NN,All shape + MODWT + CEEMDAN,4,35,0.9666666666666668
+k-NN,All shape + MODWT + CEEMDAN,5,35,0.89
+k-NN,All shape + MODWT + CEEMDAN,6,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,7,35,0.9266666666666667
+k-NN,All shape + MODWT + CEEMDAN,8,35,0.9400000000000001
+k-NN,All shape + MODWT + CEEMDAN,9,35,0.9
+k-NN,All shape + MODWT + CEEMDAN,10,35,0.9666666666666668
+k-NN,All shape + MODWT + CEEMDAN,11,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,12,35,0.9533333333333334
+k-NN,All shape + MODWT + CEEMDAN,13,35,0.9333333333333332
+k-NN,All shape + MODWT + CEEMDAN,14,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,15,35,0.9
+k-NN,All shape + MODWT + CEEMDAN,16,35,0.9333333333333332
+k-NN,All shape + MODWT + CEEMDAN,17,35,0.9066666666666666
+k-NN,All shape + MODWT + CEEMDAN,18,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,19,35,0.9333333333333332
+k-NN,All shape + MODWT + CEEMDAN,20,35,0.9666666666666668
+k-NN,All shape + MODWT + CEEMDAN,21,35,0.9033333333333333
+k-NN,All shape + MODWT + CEEMDAN,22,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,23,35,0.9199999999999999
+k-NN,All shape + MODWT + CEEMDAN,24,35,0.9400000000000001
+k-NN,All shape + texture,0,35,0.9066666666666666
+k-NN,All shape + texture,1,35,0.9400000000000001
+k-NN,All shape + texture,2,35,0.8866666666666667
+k-NN,All shape + texture,3,35,0.8933333333333333
+k-NN,All shape + texture,4,35,0.9666666666666668
+k-NN,All shape + texture,5,35,0.9066666666666666
+k-NN,All shape + texture,6,35,0.9199999999999999
+k-NN,All shape + texture,7,35,0.86
+k-NN,All shape + texture,8,35,0.9066666666666666
+k-NN,All shape + texture,9,35,0.8466666666666667
+k-NN,All shape + texture,10,35,0.8933333333333333
+k-NN,All shape + texture,11,35,0.9199999999999999
+k-NN,All shape + texture,12,35,0.9533333333333334
+k-NN,All shape + texture,13,35,0.8933333333333333
+k-NN,All shape + texture,14,35,0.8666666666666668
+k-NN,All shape + texture,15,35,0.8133333333333332
+k-NN,All shape + texture,16,35,0.8666666666666668
+k-NN,All shape + texture,17,35,0.8733333333333334
+k-NN,All shape + texture,18,35,0.86
+k-NN,All shape + texture,19,35,0.9333333333333332
+k-NN,All shape + texture,20,35,0.9199999999999999
+k-NN,All shape + texture,21,35,0.8733333333333334
+k-NN,All shape + texture,22,35,0.8466666666666667
+k-NN,All shape + texture,23,35,0.8666666666666668
+k-NN,All shape + texture,24,35,0.8866666666666667
+k-NN,CDFD,0,35,0.85
+k-NN,CDFD,1,35,0.8866666666666667
+k-NN,CDFD,2,35,0.8400000000000001
+k-NN,CDFD,3,35,0.8233333333333335
+k-NN,CDFD,4,35,0.79
+k-NN,CDFD,5,35,0.8833333333333332
+k-NN,CDFD,6,35,0.8366666666666667
+k-NN,CDFD,7,35,0.79
+k-NN,CDFD,8,35,0.8366666666666667
+k-NN,CDFD,9,35,0.7699999999999999
+k-NN,CDFD,10,35,0.8833333333333332
+k-NN,CDFD,11,35,0.8366666666666667
+k-NN,CDFD,12,35,0.8099999999999999
+k-NN,CDFD,13,35,0.86
+k-NN,CDFD,14,35,0.9199999999999999
+k-NN,CDFD,15,35,0.85
+k-NN,CDFD,16,35,0.9
+k-NN,CDFD,17,35,0.8033333333333333
+k-NN,CDFD,18,35,0.8366666666666667
+k-NN,CDFD,19,35,0.9066666666666666
+k-NN,CDFD,20,35,0.8666666666666668
+k-NN,CDFD,21,35,0.9166666666666667
+k-NN,CDFD,22,35,0.9199999999999999
+k-NN,CDFD,23,35,0.9199999999999999
+k-NN,CDFD,24,35,0.8533333333333333
+k-NN,CEEMDAN,0,35,0.7
+k-NN,CEEMDAN,1,35,0.7633333333333334
+k-NN,CEEMDAN,2,35,0.8333333333333333
+k-NN,CEEMDAN,3,35,0.82
+k-NN,CEEMDAN,4,35,0.6599999999999999
+k-NN,CEEMDAN,5,35,0.5933333333333334
+k-NN,CEEMDAN,6,35,0.76
+k-NN,CEEMDAN,7,35,0.74
+k-NN,CEEMDAN,8,35,0.7266666666666668
+k-NN,CEEMDAN,9,35,0.6599999999999999
+k-NN,CEEMDAN,10,35,0.7233333333333334
+k-NN,CEEMDAN,11,35,0.76
+k-NN,CEEMDAN,12,35,0.7966666666666666
+k-NN,CEEMDAN,13,35,0.6599999999999999
+k-NN,CEEMDAN,14,35,0.6266666666666667
+k-NN,CEEMDAN,15,35,0.76
+k-NN,CEEMDAN,16,35,0.7333333333333333
+k-NN,CEEMDAN,17,35,0.71
+k-NN,CEEMDAN,18,35,0.64
+k-NN,CEEMDAN,19,35,0.7733333333333333
+k-NN,CEEMDAN,20,35,0.7733333333333333
+k-NN,CEEMDAN,21,35,0.78
+k-NN,CEEMDAN,22,35,0.73
+k-NN,CEEMDAN,23,35,0.6900000000000001
+k-NN,CEEMDAN,24,35,0.7733333333333333
+k-NN,ConvNeXt-T (RGB),0,35,1.0
+k-NN,ConvNeXt-T (RGB),1,35,1.0
+k-NN,ConvNeXt-T (RGB),2,35,1.0
+k-NN,ConvNeXt-T (RGB),3,35,1.0
+k-NN,ConvNeXt-T (RGB),4,35,1.0
+k-NN,ConvNeXt-T (RGB),5,35,1.0
+k-NN,ConvNeXt-T (RGB),6,35,1.0
+k-NN,ConvNeXt-T (RGB),7,35,1.0
+k-NN,ConvNeXt-T (RGB),8,35,1.0
+k-NN,ConvNeXt-T (RGB),9,35,1.0
+k-NN,ConvNeXt-T (RGB),10,35,1.0
+k-NN,ConvNeXt-T (RGB),11,35,1.0
+k-NN,ConvNeXt-T (RGB),12,35,1.0
+k-NN,ConvNeXt-T (RGB),13,35,1.0
+k-NN,ConvNeXt-T (RGB),14,35,1.0
+k-NN,ConvNeXt-T (RGB),15,35,1.0
+k-NN,ConvNeXt-T (RGB),16,35,1.0
+k-NN,ConvNeXt-T (RGB),17,35,1.0
+k-NN,ConvNeXt-T (RGB),18,35,1.0
+k-NN,ConvNeXt-T (RGB),19,35,0.9866666666666667
+k-NN,ConvNeXt-T (RGB),20,35,1.0
+k-NN,ConvNeXt-T (RGB),21,35,1.0
+k-NN,ConvNeXt-T (RGB),22,35,1.0
+k-NN,ConvNeXt-T (RGB),23,35,1.0
+k-NN,ConvNeXt-T (RGB),24,35,1.0
+k-NN,ConvNeXt-T (silhouette),0,35,1.0
+k-NN,ConvNeXt-T (silhouette),1,35,1.0
+k-NN,ConvNeXt-T (silhouette),2,35,1.0
+k-NN,ConvNeXt-T (silhouette),3,35,1.0
+k-NN,ConvNeXt-T (silhouette),4,35,1.0
+k-NN,ConvNeXt-T (silhouette),5,35,1.0
+k-NN,ConvNeXt-T (silhouette),6,35,1.0
+k-NN,ConvNeXt-T (silhouette),7,35,1.0
+k-NN,ConvNeXt-T (silhouette),8,35,1.0
+k-NN,ConvNeXt-T (silhouette),9,35,1.0
+k-NN,ConvNeXt-T (silhouette),10,35,1.0
+k-NN,ConvNeXt-T (silhouette),11,35,1.0
+k-NN,ConvNeXt-T (silhouette),12,35,1.0
+k-NN,ConvNeXt-T (silhouette),13,35,1.0
+k-NN,ConvNeXt-T (silhouette),14,35,1.0
+k-NN,ConvNeXt-T (silhouette),15,35,1.0
+k-NN,ConvNeXt-T (silhouette),16,35,1.0
+k-NN,ConvNeXt-T (silhouette),17,35,1.0
+k-NN,ConvNeXt-T (silhouette),18,35,1.0
+k-NN,ConvNeXt-T (silhouette),19,35,1.0
+k-NN,ConvNeXt-T (silhouette),20,35,1.0
+k-NN,ConvNeXt-T (silhouette),21,35,1.0
+k-NN,ConvNeXt-T (silhouette),22,35,1.0
+k-NN,ConvNeXt-T (silhouette),23,35,1.0
+k-NN,ConvNeXt-T (silhouette),24,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),0,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),1,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),2,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),3,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),4,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),5,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),6,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),7,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),8,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),9,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),10,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),11,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),12,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),13,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),14,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),15,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),16,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),17,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),18,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),19,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),20,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),21,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),22,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),23,35,1.0
+k-NN,DINOv2 ViT-B/14 (RGB),24,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),0,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),1,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),2,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),3,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),4,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),5,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),6,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),7,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),8,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),9,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),10,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),11,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),12,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),13,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),14,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),15,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),16,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),17,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),18,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),19,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),20,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),21,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),22,35,0.9866666666666667
+k-NN,DINOv2 ViT-B/14 (silhouette),23,35,1.0
+k-NN,DINOv2 ViT-B/14 (silhouette),24,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),0,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),1,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),2,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),3,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),4,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),5,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),6,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),7,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),8,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),9,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),10,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),11,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),12,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),13,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),14,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),15,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),16,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),17,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),18,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),19,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),20,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),21,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),22,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),23,35,1.0
+k-NN,DINOv2 ViT-S/14 (RGB),24,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),0,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),1,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),2,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),3,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),4,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),5,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),6,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),7,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),8,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),9,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),10,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),11,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),12,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),13,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),14,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),15,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),16,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),17,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),18,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),19,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),20,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),21,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),22,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),23,35,1.0
+k-NN,DINOv2 ViT-S/14 (silhouette),24,35,1.0
+k-NN,EFA,0,35,0.9199999999999999
+k-NN,EFA,1,35,0.9
+k-NN,EFA,2,35,0.8400000000000001
+k-NN,EFA,3,35,0.8233333333333335
+k-NN,EFA,4,35,0.8866666666666667
+k-NN,EFA,5,35,0.8366666666666667
+k-NN,EFA,6,35,0.8233333333333335
+k-NN,EFA,7,35,0.79
+k-NN,EFA,8,35,0.8866666666666667
+k-NN,EFA,9,35,0.7566666666666666
+k-NN,EFA,10,35,0.8233333333333335
+k-NN,EFA,11,35,0.85
+k-NN,EFA,12,35,0.8400000000000001
+k-NN,EFA,13,35,0.7466666666666667
+k-NN,EFA,14,35,0.9066666666666666
+k-NN,EFA,15,35,0.7566666666666666
+k-NN,EFA,16,35,0.8033333333333333
+k-NN,EFA,17,35,0.8033333333333333
+k-NN,EFA,18,35,0.79
+k-NN,EFA,19,35,0.8533333333333333
+k-NN,EFA,20,35,0.8033333333333333
+k-NN,EFA,21,35,0.8033333333333333
+k-NN,EFA,22,35,0.8099999999999999
+k-NN,EFA,23,35,0.86
+k-NN,EFA,24,35,0.8533333333333333
+k-NN,MODWT,0,35,1.0
+k-NN,MODWT,1,35,1.0
+k-NN,MODWT,2,35,1.0
+k-NN,MODWT,3,35,0.9733333333333334
+k-NN,MODWT,4,35,0.9733333333333334
+k-NN,MODWT,5,35,1.0
+k-NN,MODWT,6,35,1.0
+k-NN,MODWT,7,35,1.0
+k-NN,MODWT,8,35,1.0
+k-NN,MODWT,9,35,1.0
+k-NN,MODWT,10,35,1.0
+k-NN,MODWT,11,35,0.9733333333333334
+k-NN,MODWT,12,35,1.0
+k-NN,MODWT,13,35,1.0
+k-NN,MODWT,14,35,1.0
+k-NN,MODWT,15,35,0.9733333333333334
+k-NN,MODWT,16,35,1.0
+k-NN,MODWT,17,35,1.0
+k-NN,MODWT,18,35,1.0
+k-NN,MODWT,19,35,1.0
+k-NN,MODWT,20,35,1.0
+k-NN,MODWT,21,35,1.0
+k-NN,MODWT,22,35,1.0
+k-NN,MODWT,23,35,1.0
+k-NN,MODWT,24,35,0.9733333333333334
+k-NN,MODWT + CEEMDAN,0,35,0.9266666666666667
+k-NN,MODWT + CEEMDAN,1,35,0.9533333333333334
+k-NN,MODWT + CEEMDAN,2,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,3,35,0.9533333333333334
+k-NN,MODWT + CEEMDAN,4,35,0.9333333333333332
+k-NN,MODWT + CEEMDAN,5,35,0.8866666666666667
+k-NN,MODWT + CEEMDAN,6,35,0.8699999999999999
+k-NN,MODWT + CEEMDAN,7,35,0.9166666666666667
+k-NN,MODWT + CEEMDAN,8,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,9,35,0.9533333333333334
+k-NN,MODWT + CEEMDAN,10,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,11,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,12,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,13,35,0.9533333333333334
+k-NN,MODWT + CEEMDAN,14,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,15,35,0.9166666666666667
+k-NN,MODWT + CEEMDAN,16,35,0.9166666666666667
+k-NN,MODWT + CEEMDAN,17,35,0.9400000000000001
+k-NN,MODWT + CEEMDAN,18,35,0.9166666666666667
+k-NN,MODWT + CEEMDAN,19,35,0.9533333333333334
+k-NN,MODWT + CEEMDAN,20,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,21,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,22,35,0.9666666666666668
+k-NN,MODWT + CEEMDAN,23,35,0.9333333333333332
+k-NN,MODWT + CEEMDAN,24,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),0,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),1,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),2,35,0.9166666666666667
+k-NN,ResNet-50 (RGB),3,35,1.0
+k-NN,ResNet-50 (RGB),4,35,1.0
+k-NN,ResNet-50 (RGB),5,35,1.0
+k-NN,ResNet-50 (RGB),6,35,0.9166666666666667
+k-NN,ResNet-50 (RGB),7,35,0.9866666666666667
+k-NN,ResNet-50 (RGB),8,35,0.9533333333333334
+k-NN,ResNet-50 (RGB),9,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),10,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),11,35,0.95
+k-NN,ResNet-50 (RGB),12,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),13,35,1.0
+k-NN,ResNet-50 (RGB),14,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),15,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),16,35,0.8866666666666667
+k-NN,ResNet-50 (RGB),17,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),18,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),19,35,0.9533333333333334
+k-NN,ResNet-50 (RGB),20,35,1.0
+k-NN,ResNet-50 (RGB),21,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),22,35,0.8033333333333333
+k-NN,ResNet-50 (RGB),23,35,0.9666666666666668
+k-NN,ResNet-50 (RGB),24,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),0,35,0.9533333333333334
+k-NN,ResNet-50 (silhouette),1,35,0.9333333333333333
+k-NN,ResNet-50 (silhouette),2,35,0.9200000000000002
+k-NN,ResNet-50 (silhouette),3,35,0.9733333333333334
+k-NN,ResNet-50 (silhouette),4,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),5,35,0.96
+k-NN,ResNet-50 (silhouette),6,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),7,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),8,35,0.9333333333333333
+k-NN,ResNet-50 (silhouette),9,35,0.8866666666666667
+k-NN,ResNet-50 (silhouette),10,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),11,35,0.8866666666666667
+k-NN,ResNet-50 (silhouette),12,35,0.9866666666666667
+k-NN,ResNet-50 (silhouette),13,35,0.9333333333333333
+k-NN,ResNet-50 (silhouette),14,35,0.9400000000000001
+k-NN,ResNet-50 (silhouette),15,35,0.9
+k-NN,ResNet-50 (silhouette),16,35,0.9200000000000002
+k-NN,ResNet-50 (silhouette),17,35,0.9533333333333334
+k-NN,ResNet-50 (silhouette),18,35,1.0
+k-NN,ResNet-50 (silhouette),19,35,0.8533333333333333
+k-NN,ResNet-50 (silhouette),20,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),21,35,0.8866666666666667
+k-NN,ResNet-50 (silhouette),22,35,0.9666666666666668
+k-NN,ResNet-50 (silhouette),23,35,1.0
+k-NN,ResNet-50 (silhouette),24,35,0.9533333333333334
+k-NN,Shape + decomposition + DINOv2-B silhouette,0,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,1,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,2,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,3,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,4,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,5,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,6,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,7,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,8,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,9,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,10,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,11,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,12,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,13,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,14,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,15,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,16,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,17,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,18,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,19,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,20,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,21,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,22,35,0.9666666666666668
+k-NN,Shape + decomposition + DINOv2-B silhouette,23,35,1.0
+k-NN,Shape + decomposition + DINOv2-B silhouette,24,35,0.9666666666666668
+k-NN,Shape indices,0,35,0.8333333333333333
+k-NN,Shape indices,1,35,0.8
+k-NN,Shape indices,2,35,0.8666666666666668
+k-NN,Shape indices,3,35,0.8
+k-NN,Shape indices,4,35,0.8400000000000001
+k-NN,Shape indices,5,35,0.8
+k-NN,Shape indices,6,35,0.8666666666666668
+k-NN,Shape indices,7,35,0.82
+k-NN,Shape indices,8,35,0.8333333333333333
+k-NN,Shape indices,9,35,0.8666666666666668
+k-NN,Shape indices,10,35,0.8333333333333333
+k-NN,Shape indices,11,35,0.8333333333333333
+k-NN,Shape indices,12,35,0.8666666666666668
+k-NN,Shape indices,13,35,0.8266666666666668
+k-NN,Shape indices,14,35,0.7733333333333333
+k-NN,Shape indices,15,35,0.7466666666666667
+k-NN,Shape indices,16,35,0.7733333333333333
+k-NN,Shape indices,17,35,0.8333333333333333
+k-NN,Shape indices,18,35,0.7733333333333333
+k-NN,Shape indices,19,35,0.8333333333333333
+k-NN,Shape indices,20,35,0.8533333333333333
+k-NN,Shape indices,21,35,0.8333333333333333
+k-NN,Shape indices,22,35,0.8733333333333334
+k-NN,Shape indices,23,35,0.8333333333333333
+k-NN,Shape indices,24,35,0.7866666666666667

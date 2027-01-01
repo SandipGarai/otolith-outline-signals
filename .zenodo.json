@@ -1,0 +1,39 @@
+{
+  "title": "Data and code for: Otolith outlines as signals – wavelet–CEEMDAN energy fingerprints and mirror-image pairing for interpretable, leakage-aware fish species identification",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "<p>Photographs of 91 sagittal otolith images (64 otoliths from 35 fish analysed, after removing 25 duplicate images and 2 otoliths that were not properly cleaned) of <i>Anodontostoma chacunda</i>, <i>Coilia dussumieri</i>, <i>Epinephelus diacanthus</i>, <i>Johnius glaucus</i> and <i>Mugil cephalus</i>, with the complete, reproducible Python pipeline: duplicate audit, segmentation, classical shape descriptors, MODWT and CEEMDAN decomposition of the outline signal, pretrained deep networks (frozen and fine-tuned), nested repeated cross-validation split by fish, growth-zone feasibility analysis, with all derived data and lists of the images used, with their fish and side. One command (<code>./run_all.sh</code>) reproduces every number.</p>",
+  "creators": [
+    {
+      "name": "Mallik, Abhijit",
+      "affiliation": "College of Fisheries, Rani Lakshmi Bai Central Agricultural University, Datia Campus, India"
+    },
+    {
+      "name": "Garai, Sandip",
+      "affiliation": "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India",
+      "orcid": "0000-0002-8721-3361"
+    },
+    {
+      "name": "Paul, Ranjit Kumar",
+      "affiliation": "ICAR-Indian Agricultural Statistics Research Institute, New Delhi, India"
+    },
+    {
+      "name": "Misra, Tanuj",
+      "affiliation": "Rani Lakshmi Bai Central Agricultural University, Jhansi, India"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "otolith shape",
+    "species identification",
+    "wavelet transform",
+    "MODWT",
+    "CEEMDAN",
+    "transfer learning",
+    "DINOv2",
+    "nested cross-validation",
+    "fisheries"
+  ],
+  "notes": "Code under the MIT licence (LICENSE); images and derived data under CC BY 4.0 (data/LICENSE.md). Contact: Tanuj Misra (tanujmisra102@gmail.com); Sandip Garai (sandipnicksandy@gmail.com)."
+}

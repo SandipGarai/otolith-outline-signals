@@ -1,0 +1,51 @@
+data,repeat,balanced_accuracy
+"All 88 images (copies kept, images split at random)",0,1.0
+"All 88 images (copies kept, images split at random)",1,0.9833333333333332
+"All 88 images (copies kept, images split at random)",2,1.0
+"All 88 images (copies kept, images split at random)",3,0.9833333333333332
+"All 88 images (copies kept, images split at random)",4,0.9833333333333332
+"All 88 images (copies kept, images split at random)",5,0.9833333333333332
+"All 88 images (copies kept, images split at random)",6,1.0
+"All 88 images (copies kept, images split at random)",7,1.0
+"All 88 images (copies kept, images split at random)",8,1.0
+"All 88 images (copies kept, images split at random)",9,1.0
+"All 88 images (copies kept, images split at random)",10,0.9756410256410255
+"All 88 images (copies kept, images split at random)",11,0.9833333333333332
+"All 88 images (copies kept, images split at random)",12,0.9833333333333332
+"All 88 images (copies kept, images split at random)",13,0.9833333333333332
+"All 88 images (copies kept, images split at random)",14,0.9833333333333332
+"All 88 images (copies kept, images split at random)",15,0.9833333333333332
+"All 88 images (copies kept, images split at random)",16,0.9833333333333332
+"All 88 images (copies kept, images split at random)",17,1.0
+"All 88 images (copies kept, images split at random)",18,1.0
+"All 88 images (copies kept, images split at random)",19,0.9833333333333332
+"All 88 images (copies kept, images split at random)",20,0.9833333333333332
+"All 88 images (copies kept, images split at random)",21,0.9833333333333332
+"All 88 images (copies kept, images split at random)",22,0.9833333333333332
+"All 88 images (copies kept, images split at random)",23,1.0
+"All 88 images (copies kept, images split at random)",24,0.9833333333333332
+"64 otoliths, split by fish (main design)",0,1.0
+"64 otoliths, split by fish (main design)",1,0.9818181818181818
+"64 otoliths, split by fish (main design)",2,0.9818181818181818
+"64 otoliths, split by fish (main design)",3,0.9454545454545455
+"64 otoliths, split by fish (main design)",4,1.0
+"64 otoliths, split by fish (main design)",5,0.9818181818181818
+"64 otoliths, split by fish (main design)",6,1.0
+"64 otoliths, split by fish (main design)",7,0.9818181818181818
+"64 otoliths, split by fish (main design)",8,0.9818181818181818
+"64 otoliths, split by fish (main design)",9,0.9818181818181818
+"64 otoliths, split by fish (main design)",10,1.0
+"64 otoliths, split by fish (main design)",11,0.9818181818181818
+"64 otoliths, split by fish (main design)",12,1.0
+"64 otoliths, split by fish (main design)",13,1.0
+"64 otoliths, split by fish (main design)",14,1.0
+"64 otoliths, split by fish (main design)",15,0.9818181818181818
+"64 otoliths, split by fish (main design)",16,0.9818181818181818
+"64 otoliths, split by fish (main design)",17,0.9556363636363636
+"64 otoliths, split by fish (main design)",18,0.9818181818181818
+"64 otoliths, split by fish (main design)",19,0.9818181818181818
+"64 otoliths, split by fish (main design)",20,0.9818181818181818
+"64 otoliths, split by fish (main design)",21,1.0
+"64 otoliths, split by fish (main design)",22,0.9636363636363636
+"64 otoliths, split by fish (main design)",23,0.9818181818181818
+"64 otoliths, split by fish (main design)",24,0.9818181818181818

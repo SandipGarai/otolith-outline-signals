@@ -1,0 +1,2 @@
+near_dup_threshold,max_mad_within_duplicates,min_mad_between_distinct_images
+0.5,0.00043,3.3755326704545454

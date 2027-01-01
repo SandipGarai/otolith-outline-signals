@@ -1,0 +1,2 @@
+torch,timm,cuda,device
+2.11.0+cu128,1.0.32,12.8,NVIDIA RTX PRO 6000 Blackwell Server Edition

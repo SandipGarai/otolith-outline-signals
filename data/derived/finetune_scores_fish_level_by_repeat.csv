@@ -1,0 +1,11 @@
+input,repeat,balanced_accuracy
+RGB,0,1.0
+RGB,1,1.0
+RGB,2,1.0
+RGB,3,1.0
+RGB,4,1.0
+silhouette,0,1.0
+silhouette,1,1.0
+silhouette,2,1.0
+silhouette,3,1.0
+silhouette,4,1.0

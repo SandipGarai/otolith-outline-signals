@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+weights/
+*.safetensors
+.DS_Store
+Thumbs.db
+
+# created when the pipeline runs
+logs/

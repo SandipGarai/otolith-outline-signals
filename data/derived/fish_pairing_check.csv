@@ -1,0 +1,2 @@
+n_otoliths,n_fish,n_pairs,n_single,n_adjacent,expected_adjacent,p_adjacent,n_within_nn
+64,35,29,6,20,6.2786,0.0,14

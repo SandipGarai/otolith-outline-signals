@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite them as below."
+title: "Data and code for: Otolith outlines as signals – wavelet–CEEMDAN energy fingerprints and mirror-image pairing for interpretable, leakage-aware fish species identification"
+type: dataset
+version: 1.0.0
+date-released: 2027-01-01
+license: [MIT, CC-BY-4.0]
+authors:
+  - family-names: Mallik
+    given-names: Abhijit
+    affiliation: "College of Fisheries, Rani Lakshmi Bai Central Agricultural University, Datia Campus, Madhya Pradesh, India"
+  - family-names: Garai
+    given-names: Sandip
+    email: "sandipnicksandy@gmail.com"
+    orcid: "https://orcid.org/0000-0002-8721-3361"
+    affiliation: "ICAR-Indian Institute of Agricultural Biotechnology, Ranchi, India"
+  - family-names: Paul
+    given-names: Ranjit Kumar
+    affiliation: "ICAR-Indian Agricultural Statistics Research Institute, New Delhi, India"
+  - family-names: Misra
+    given-names: Tanuj
+    email: "tanujmisra102@gmail.com"
+    affiliation: "Rani Lakshmi Bai Central Agricultural University, Jhansi, India"
+keywords:
+  - otolith shape
+  - species identification
+  - wavelet transform
+  - MODWT
+  - CEEMDAN
+  - transfer learning
+  - DINOv2
+  - nested cross-validation

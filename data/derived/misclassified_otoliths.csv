@@ -1,0 +1,5 @@
+image_id,observed,error_rate,most_common_prediction
+603_41,ED,0.68,MC
+603_44,ED,0.08,ED
+603_46,ED,0.08,ED
+703_59,MC,0.04,MC

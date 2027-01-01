@@ -1,0 +1,2 @@
+architecture,epochs,batch,lr_backbone,lr_head,weight_decay,warmup_epochs,label_smoothing,repeats,folds,seconds
+convnext_tiny.fb_in22k_ft_in1k,40,16,0.0001,0.001,0.05,3,0.1,5,4,349
