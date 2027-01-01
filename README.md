@@ -14,7 +14,7 @@ This repository holds the photographs, every analysis script and every derived d
 
 | Code | Species | Family | Images | Unique |
 |---|---|---|---|---|
-| AC | *Anodontostoma chacunda* | Clupeidae | 20 | 13 |
+| AC | *Anodontostoma chacunda* | Dorosomatidae | 20 | 13 |
 | CD | *Coilia dussumieri* | Engraulidae | 16 | 8 |
 | ED | *Epinephelus diacanthus* | Epinephelidae | 13 | 12 |
 | JG | *Johnius glaucus* | Sciaenidae | 16 | 8 |

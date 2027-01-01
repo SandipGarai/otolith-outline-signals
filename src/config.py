@@ -36,7 +36,7 @@ SPECIES_NAMES = {                              # binomials supplied by the autho
     "JG": "Johnius glaucus",
     "MC": "Mugil cephalus",
 }
-SPECIES_FAMILY = {"AC": "Clupeidae", "CD": "Engraulidae", "ED": "Epinephelidae",
+SPECIES_FAMILY = {"AC": "Dorosomatidae", "CD": "Engraulidae", "ED": "Epinephelidae",
                   "JG": "Sciaenidae", "MC": "Mugilidae"}
 SPECIES_SHORT = {k: f"{v.split()[0][0]}. {v.split()[1]}" for k, v in SPECIES_NAMES.items()}
 # Images excluded before analysis: the otoliths had not been properly cleaned
